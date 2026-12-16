@@ -1,6 +1,8 @@
 package com.igilro.server.route.infrastructure.shade
 
 import com.igilro.server.route.application.ImportBuildingShadeUseCase
+import com.igilro.server.route.infrastructure.DataImportMode
+import com.igilro.server.route.infrastructure.ImportOptions
 import org.slf4j.LoggerFactory
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.boot.ApplicationArguments
@@ -21,7 +23,7 @@ class BuildingShadeImportRunner(
     private val environment: Environment,
 ) : ApplicationRunner {
     override fun run(args: ApplicationArguments) {
-        require(!environment.containsProperty("igilro.graph-import.file")) { "Run graph and building imports separately" }
+        ImportOptions.validate(environment, DataImportMode.LOCAL_BUILDINGS)
         val result = importer.execute(GeoJsonBuildingReader().read(Path.of(file)))
         LoggerFactory.getLogger(javaClass).info("건물 자료 적재 완료: version={}, buildings={}, knownHeights={}, reused={}",
             result.dataVersion, result.buildingCount, result.knownHeightCount, result.reused)

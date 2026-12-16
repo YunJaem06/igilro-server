@@ -2,6 +2,8 @@ package com.igilro.server.route.infrastructure.data
 
 import com.igilro.server.route.application.ImportWalkingGraphUseCase
 import com.igilro.server.route.domain.GraphImportPolicy
+import com.igilro.server.route.infrastructure.DataImportMode
+import com.igilro.server.route.infrastructure.ImportOptions
 import com.igilro.server.route.infrastructure.osm.OsmGraphReader
 import org.slf4j.LoggerFactory
 import org.springframework.boot.ApplicationArguments
@@ -18,8 +20,8 @@ class RouteDataImportRunner(
     private val environment: Environment,
 ) : ApplicationRunner {
     override fun run(args: ApplicationArguments) {
+        ImportOptions.validate(environment, DataImportMode.PINNED_GRAPH)
         require(environment.getProperty("spring.main.web-application-type") == "none") { "Route data import must be a non-web task" }
-        require(!environment.containsProperty("igilro.graph-import.file") && !environment.containsProperty("igilro.building-import.file"))
         val data = requireNotNull(files.prepared) { "Route data import requires a pinned dataset" }
         val graph = data.manifest.graph
         val prepared = OsmGraphReader().read(data.directory.resolve("walking.osm"),graph.areaId,graph.areaName,graph.bounds,graph.source)

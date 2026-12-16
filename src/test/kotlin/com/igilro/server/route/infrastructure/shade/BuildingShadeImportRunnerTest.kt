@@ -15,7 +15,7 @@ class BuildingShadeImportRunnerTest {
         val importer = ImportBuildingShadeUseCase(BuildingShadeImportRepository { error("Must not save on conflicting import configuration") })
         val runner = BuildingShadeImportRunner(importer, "not-a-file", MockEnvironment().withProperty("igilro.graph-import.file", "graph.osm"))
         val failure = assertFailsWith<IllegalArgumentException> { runner.run(DefaultApplicationArguments()) }
-        assertEquals("Run graph and building imports separately", failure.message)
+        assertEquals("Run graph, building and pinned route data imports separately", failure.message)
     }
 
     @Test

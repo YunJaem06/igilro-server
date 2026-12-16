@@ -24,6 +24,8 @@ manifest schema v1은 정확히 `scene.json`(32 MB), `roads.osm`(20 MB), `walkin
 
 동일 image digest로 Flyway → `data-import` → 앱 배포를 순차 실행합니다. data-import는 `IGILRO_ROUTE_DATA_IMPORT_GRAPH=true`, `SPRING_MAIN_WEB_APPLICATION_TYPE=none`, `SPRING_FLYWAY_ENABLED=false`와 migrator DB 역할을 사용합니다. 검증된 walking.osm을 기존 OSM reader로 읽고 expectedDataVersion과 일치할 때만 저장합니다. 실행 완료 후 Spring context를 닫습니다.
 
+로컬 그래프(`igilro.graph-import.file`), 건물(`igilro.building-import.file`), S3 그래프 초기화(`igilro.route-data.import-graph=true`)는 한 번에 하나만 실행합니다. 세 적재 Runner 모두 파일 파싱·DB 적재 전에 공통 옵션 검증을 수행하므로, 실행 순서와 관계없이 옵션 충돌이 있으면 어느 적재 저장소에도 쓰지 않습니다. `igilro.route-data.import-graph=false`는 로컬 단독 적재를 막지 않습니다.
+
 자동 초기화는 비어 있는 그래프 집합을 생성하거나, 이미 활성화된 단일 area/version을 재사용합니다. DB transaction의 advisory lock 안에서 검사하므로 두 배포가 서로 다른 버전을 동시에 활성화할 수 없습니다. 다른 버전·추가 지역이 있으면 기존 자료를 보존하고 중단합니다. 통상 배포에서 활성 그래프를 교체하지 않아 이전 app revision으로 복구해도 같은 그래프를 사용합니다. 그래프 교체는 별도 검토·초기화/복구 계획이 필요한 후속 작업입니다.
 
 배포 도구는 health 외에 일반 경로의 dataVersion, 모델 coverage/scene version, fastest/shade의 좌표·거리·시간·안내·평가시각, Kakao 장소 검색을 확인합니다. 실패하면 이전 ECS task revision/실행 수로 복구합니다. DB schema와 외부 secret 값은 자동 롤백하지 않습니다. 스키마 변경은 이전 앱과 호환되게 작성하고 이전 S3 객체 버전도 보존합니다.
