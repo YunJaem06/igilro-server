@@ -55,6 +55,7 @@ DB_USERNAME=igilro DB_PASSWORD=local_custom_password \
 | 실제 도보 경로 검색 | `POST http://localhost:8080/api/v1/routes/search` |
 | 실험적 3D 모델 기반 경로 예측 | `POST http://localhost:8080/api/v1/routes/predictions/search` |
 | 예측 검색 범위·연결된 보행망 | `GET http://localhost:8080/api/v1/routes/predictions/coverage` |
+| 모델 예측 지원 지역 목록 | `GET http://localhost:8080/api/v1/routes/predictions/regions` — [서울숲·성수 확장과 지역 선택](docs/prediction-regions.md) |
 | 지도용 건물·지면 예측 그늘 | `POST http://localhost:8080/api/v1/routes/predictions/map` — [앱 연결 계약](docs/model-prediction-map.md) |
 | 한국 장소명·주소 검색 | `GET http://localhost:8080/api/v1/places/search?query=서울숲` |
 | 서비스 및 공간 DB 상태 | `GET http://localhost:8080/api/v1/health` |

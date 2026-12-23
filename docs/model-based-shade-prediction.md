@@ -6,6 +6,8 @@
 
 2026-12-16: 지도용 건물·지면 그늘 데이터는 `POST /api/v1/routes/predictions/map`을 사용한다. [지도 API와 Flutter 연결 문서](model-prediction-map.md)를 참고한다. 모델 경로 응답에 `solarReference: {longitude,latitude}`를 추가했다. 지도 요청에 경로의 `evaluatedAt`, `predictionDataVersion`, `solarReference`를 전달하면 같은 태양·장면으로 계산한다. 기존 캡처 예시는 추가 전 응답이며 기존 필드·계산 결과는 유지한다.
 
+2026-12-17: [서울숲·성수 연결 지역과 다지역 카탈로그](prediction-regions.md)를 추가했다. 아래 범위·수치는 이전 `seoul-forest-navigation` 장면의 기록이며, 해당 카탈로그에서는 `?areaId=seoul-forest-navigation`으로 재현한다. 확장 지역의 기본 범위·새 예시·검증 수치는 새 문서를 따른다.
+
 ## 검색 범위와 연결성
 
 `GET /api/v1/routes/predictions/coverage`를 먼저 호출한다. 앱에 예전 300m 실험 구역 좌표를 고정하지 않는다.

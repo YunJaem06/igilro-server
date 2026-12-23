@@ -69,6 +69,8 @@ igilro:
     max-concurrent-searches: ${ROUTE_SEARCH_MAX_CONCURRENT:2}
   shade-prediction:
     file: ${SHADE_PREDICTION_FILE:}
+    manifest: ${SHADE_PREDICTION_MANIFEST:}
+    max-cached-regions: ${SHADE_PREDICTION_MAX_CACHED_REGIONS:2}
   shade-routing:
     ground-verified-datasets: ${SHADE_GROUND_VERIFIED_DATASETS:}
   places:

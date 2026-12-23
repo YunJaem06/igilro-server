@@ -1,0 +1,1738 @@
+{
+  "routes" : [ {
+    "id" : "1981e5a1-eaff-4f23-bc46-af05c23b9540",
+    "mode" : "shade",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 127.0373961, 37.5445572 ], [ 127.0373606, 37.5446789 ], [ 127.037339, 37.5448006 ], [ 127.0373263, 37.5449126 ], [ 127.0373293, 37.5450201 ], [ 127.0373437, 37.5451301 ], [ 127.0373497, 37.5451557 ], [ 127.0373686, 37.5452365 ], [ 127.0374085, 37.5453441 ], [ 127.0374562, 37.5454446 ], [ 127.0375415, 37.5455707 ], [ 127.0376188, 37.5456583 ], [ 127.0377149, 37.5457471 ], [ 127.0378124, 37.5458267 ], [ 127.0379057, 37.5458928 ], [ 127.0379932, 37.5459461 ], [ 127.0381458, 37.5460268 ], [ 127.0382712, 37.5460828 ], [ 127.0383953, 37.546127 ], [ 127.0385192, 37.5461563 ], [ 127.0386665, 37.5461735 ], [ 127.0388108, 37.5461801 ], [ 127.0389779, 37.5461805 ], [ 127.0392066, 37.5467035 ], [ 127.0393304, 37.5469842 ], [ 127.0394115, 37.5471595 ], [ 127.0394523, 37.5471615 ], [ 127.0395902, 37.5474173 ], [ 127.0399043, 37.5473283 ], [ 127.039935, 37.5473197 ], [ 127.0402032, 37.5472416 ], [ 127.0403602, 37.5472015 ], [ 127.0406334, 37.5471255 ], [ 127.0409066, 37.5470495 ], [ 127.0412253, 37.5469609 ], [ 127.0416263, 37.5468494 ], [ 127.0418642, 37.5467832 ], [ 127.042247, 37.5466768 ], [ 127.0425963, 37.5465798 ], [ 127.042636, 37.5466785 ], [ 127.042864, 37.5471782 ], [ 127.042914, 37.5473088 ], [ 127.0430296, 37.5472748 ], [ 127.0431547, 37.547576 ], [ 127.0441186, 37.5472871 ], [ 127.0440906, 37.5473637 ], [ 127.0438441, 37.5481003 ], [ 127.0436602, 37.5485513 ], [ 127.0435851, 37.5485771 ], [ 127.043158, 37.5487239 ], [ 127.0424356, 37.5489722 ], [ 127.0423588, 37.54936 ], [ 127.0423274, 37.5495186 ], [ 127.0422065, 37.5498733 ], [ 127.0424913, 37.5498516 ], [ 127.0431046, 37.5498103 ], [ 127.0431589, 37.5498163 ], [ 127.0433175, 37.549834 ], [ 127.0436535, 37.5498715 ], [ 127.0440316, 37.5497845 ], [ 127.0441611, 37.5497901 ], [ 127.044297, 37.5497915 ], [ 127.0444454, 37.5498688 ], [ 127.0444845, 37.5498892 ], [ 127.0445687, 37.5499331 ], [ 127.0450624, 37.5501902 ], [ 127.04544, 37.5503869 ], [ 127.0454655, 37.5504021 ], [ 127.0456297, 37.5500805 ], [ 127.0457091, 37.5500064 ], [ 127.0461258, 37.5497596 ], [ 127.046354, 37.5496245 ], [ 127.0459345, 37.5491459 ], [ 127.0467365, 37.5485439 ], [ 127.0467829, 37.5484393 ], [ 127.0467554, 37.548436 ], [ 127.0466108, 37.5484397 ], [ 127.0464658, 37.5484434 ], [ 127.0461833, 37.5484989 ], [ 127.0458424, 37.5486563 ], [ 127.0455696, 37.5486936 ], [ 127.0454499, 37.5486364 ], [ 127.0450949, 37.5483542 ], [ 127.0450317, 37.5484044 ], [ 127.0449231, 37.548374 ], [ 127.0446922, 37.5483394 ], [ 127.0446922, 37.548186 ], [ 127.0446918, 37.548119 ], [ 127.044691, 37.5480013 ], [ 127.0446909, 37.5479788 ], [ 127.04468, 37.5479699 ], [ 127.0465937, 37.5473295 ], [ 127.046757, 37.5472749 ], [ 127.04731, 37.5470898 ], [ 127.0482144, 37.5468028 ], [ 127.0487827, 37.5466224 ], [ 127.0493463, 37.5464436 ], [ 127.049214, 37.5461655 ], [ 127.0491398, 37.5460107 ], [ 127.0493971, 37.5459195 ], [ 127.0496778, 37.5458251 ], [ 127.0501343, 37.5457116 ], [ 127.0519283, 37.5452584 ], [ 127.0520029, 37.5451388 ], [ 127.0523445, 37.545015 ], [ 127.05265, 37.5449043 ], [ 127.0525882, 37.5447072 ], [ 127.0526251, 37.5447262 ], [ 127.052927, 37.5447197 ], [ 127.0530301, 37.5447666 ], [ 127.0531656, 37.5447934 ], [ 127.0533858, 37.5452646 ], [ 127.054065, 37.5450538 ], [ 127.0551437, 37.5447139 ], [ 127.0553223, 37.5446577 ] ]
+    },
+    "distanceMeters" : 3291.2,
+    "durationSeconds" : 2351,
+    "additionalDurationSeconds" : 436,
+    "prediction" : {
+      "status" : "MODEL_BASED_PREDICTION",
+      "modeledShadeRatio" : 0.6738091772228589,
+      "baselineModeledShadeRatio" : 0.4447429773532367,
+      "physicalShadeCoverage" : null
+    },
+    "shadeSegments" : [ {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0373961, 37.5445572 ], [ 127.0373606, 37.5446789 ], [ 127.037339, 37.5448006 ], [ 127.0373263, 37.5449126 ], [ 127.0373293, 37.5450201 ], [ 127.0373437, 37.5451301 ], [ 127.0373497, 37.5451557 ], [ 127.0373686, 37.5452365 ], [ 127.0374085, 37.5453441 ], [ 127.0374562, 37.5454446 ], [ 127.0375415, 37.5455707 ], [ 127.0376188, 37.5456583 ], [ 127.0377149, 37.5457471 ], [ 127.0378124, 37.5458267 ], [ 127.0379057, 37.5458928 ], [ 127.0379932, 37.5459461 ], [ 127.0381458, 37.5460268 ], [ 127.0382712, 37.5460828 ], [ 127.0383953, 37.546127 ], [ 127.0385192, 37.5461563 ], [ 127.0386665, 37.5461735 ], [ 127.0388108, 37.5461801 ], [ 127.0389779, 37.5461805 ], [ 127.0392066, 37.5467035 ], [ 127.0393304, 37.5469842 ], [ 127.0394115, 37.5471595 ], [ 127.0394421, 37.547161 ] ]
+      },
+      "fromDistanceMeters" : 0.0,
+      "toDistanceMeters" : 385.60141493179924,
+      "distanceMeters" : 385.60141493179924
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0394421, 37.547161 ], [ 127.0394523, 37.5471615 ], [ 127.0395902, 37.5474173 ], [ 127.0399043, 37.5473283 ], [ 127.039935, 37.5473197 ], [ 127.04015587058824, 37.547255382352944 ] ]
+      },
+      "fromDistanceMeters" : 385.60141493179924,
+      "toDistanceMeters" : 470.45648736453757,
+      "distanceMeters" : 84.85507243273833
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04015587058824, 37.547255382352944 ], [ 127.04017164705881, 37.547250788235296 ] ]
+      },
+      "fromDistanceMeters" : 470.45648736453757,
+      "toDistanceMeters" : 471.9382035877497,
+      "distanceMeters" : 1.4817162232121177
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04017164705881, 37.547250788235296 ], [ 127.0402032, 37.5472416 ], [ 127.0403602, 37.5472015 ], [ 127.0406334, 37.5471255 ], [ 127.0409066, 37.5470495 ], [ 127.0412253, 37.5469609 ], [ 127.0416263, 37.5468494 ], [ 127.0418642, 37.5467832 ], [ 127.042247, 37.5466768 ], [ 127.0425963, 37.5465798 ], [ 127.042636, 37.5466785 ], [ 127.042864, 37.5471782 ], [ 127.042914, 37.5473088 ], [ 127.0430296, 37.5472748 ], [ 127.0431547, 37.547576 ], [ 127.04341421153846, 37.54749821923077 ] ]
+      },
+      "fromDistanceMeters" : 471.9382035877497,
+      "toDistanceMeters" : 854.7253151089656,
+      "distanceMeters" : 382.7871115212159
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04341421153846, 37.54749821923077 ], [ 127.0434195076923, 37.54749663186813 ] ]
+      },
+      "fromDistanceMeters" : 854.7253151089656,
+      "toDistanceMeters" : 855.2244775951979,
+      "distanceMeters" : 0.49916248623230786
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0434195076923, 37.54749663186813 ], [ 127.04400738076923, 37.547320434615386 ] ]
+      },
+      "fromDistanceMeters" : 855.2244775951979,
+      "toDistanceMeters" : 910.631513566984,
+      "distanceMeters" : 55.40703597178617
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04400738076923, 37.547320434615386 ], [ 127.0441186, 37.5472871 ], [ 127.0440906, 37.5473637 ], [ 127.0438441, 37.5481003 ], [ 127.04382154622641, 37.54815561132076 ] ]
+      },
+      "fromDistanceMeters" : 910.631513566984,
+      "toDistanceMeters" : 1021.185935415633,
+      "distanceMeters" : 110.55442184864899
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04382154622641, 37.54815561132076 ], [ 127.04377643867925, 37.548266233962266 ] ]
+      },
+      "fromDistanceMeters" : 1021.185935415633,
+      "toDistanceMeters" : 1034.1134644162482,
+      "distanceMeters" : 12.927529000615209
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04377643867925, 37.548266233962266 ], [ 127.0436602, 37.5485513 ], [ 127.0435851, 37.5485771 ], [ 127.04352849638555, 37.54859655542169 ] ]
+      },
+      "fromDistanceMeters" : 1034.1134644162482,
+      "toDistanceMeters" : 1080.0812184625083,
+      "distanceMeters" : 45.9677540462601
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04352849638555, 37.54859655542169 ], [ 127.043158, 37.5487239 ], [ 127.04302384, 37.54877001285714 ] ]
+      },
+      "fromDistanceMeters" : 1080.0812184625083,
+      "toDistanceMeters" : 1128.5723626134422,
+      "distanceMeters" : 48.491144150933906
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04302384, 37.54877001285714 ], [ 127.04283808000001, 37.54883386142857 ] ]
+      },
+      "fromDistanceMeters" : 1128.5723626134422,
+      "toDistanceMeters" : 1146.421549624367,
+      "distanceMeters" : 17.849187010924652
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04283808000001, 37.54883386142857 ], [ 127.0424356, 37.5489722 ], [ 127.04241814545455, 37.54906033636364 ] ]
+      },
+      "fromDistanceMeters" : 1146.421549624367,
+      "toDistanceMeters" : 1195.0151858687077,
+      "distanceMeters" : 48.593636244340814
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04241814545455, 37.54906033636364 ], [ 127.0423588, 37.54936 ], [ 127.0423274, 37.5495186 ], [ 127.0422065, 37.5498733 ], [ 127.0424913, 37.5498516 ], [ 127.0431046, 37.5498103 ], [ 127.0431589, 37.5498163 ], [ 127.0433175, 37.549834 ], [ 127.0436535, 37.5498715 ], [ 127.0440316, 37.5497845 ], [ 127.0441611, 37.5497901 ], [ 127.044297, 37.5497915 ], [ 127.0443387375, 37.549813240625 ] ]
+      },
+      "fromDistanceMeters" : 1195.0151858687077,
+      "toDistanceMeters" : 1478.3286696913738,
+      "distanceMeters" : 283.31348382266606
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0443387375, 37.549813240625 ], [ 127.0444454, 37.5498688 ], [ 127.0444845, 37.5498892 ], [ 127.04449385555556, 37.54989407777778 ] ]
+      },
+      "fromDistanceMeters" : 1478.3286696913738,
+      "toDistanceMeters" : 1494.69325752436,
+      "distanceMeters" : 16.364587832986217
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04449385555556, 37.54989407777778 ], [ 127.04455466666667, 37.54992578333333 ] ]
+      },
+      "fromDistanceMeters" : 1494.69325752436,
+      "toDistanceMeters" : 1501.1095902218315,
+      "distanceMeters" : 6.416332697471489
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04455466666667, 37.54992578333333 ], [ 127.0445687, 37.5499331 ], [ 127.04482260285715, 37.550065322857144 ] ]
+      },
+      "fromDistanceMeters" : 1501.1095902218315,
+      "toDistanceMeters" : 1529.3706181689586,
+      "distanceMeters" : 28.261027947127104
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04482260285715, 37.550065322857144 ], [ 127.0448414104762, 37.55007511714286 ] ]
+      },
+      "fromDistanceMeters" : 1529.3706181689586,
+      "toDistanceMeters" : 1531.354346745712,
+      "distanceMeters" : 1.9837285767534922
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0448414104762, 37.55007511714286 ], [ 127.04494955428572, 37.55013143428572 ] ]
+      },
+      "fromDistanceMeters" : 1531.354346745712,
+      "toDistanceMeters" : 1542.7607860620446,
+      "distanceMeters" : 11.40643931633258
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04494955428572, 37.55013143428572 ], [ 127.04496836190476, 37.550141228571434 ] ]
+      },
+      "fromDistanceMeters" : 1542.7607860620446,
+      "toDistanceMeters" : 1544.7445146387981,
+      "distanceMeters" : 1.9837285767534922
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04496836190476, 37.550141228571434 ], [ 127.04504359238096, 37.550180405714286 ] ]
+      },
+      "fromDistanceMeters" : 1544.7445146387981,
+      "toDistanceMeters" : 1552.679428945812,
+      "distanceMeters" : 7.934914307013969
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04504359238096, 37.550180405714286 ], [ 127.04505769809525, 37.550187751428574 ] ]
+      },
+      "fromDistanceMeters" : 1552.679428945812,
+      "toDistanceMeters" : 1554.1672253783772,
+      "distanceMeters" : 1.4877964325651192
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04505769809525, 37.550187751428574 ], [ 127.0450624, 37.5501902 ], [ 127.04515208000001, 37.55023691625 ] ]
+      },
+      "fromDistanceMeters" : 1554.1672253783772,
+      "toDistanceMeters" : 1564.1229874815679,
+      "distanceMeters" : 9.955762103190636
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04515208000001, 37.55023691625 ], [ 127.04519928, 37.55026150375 ] ]
+      },
+      "fromDistanceMeters" : 1564.1229874815679,
+      "toDistanceMeters" : 1569.101845354727,
+      "distanceMeters" : 4.978857873159086
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04519928, 37.55026150375 ], [ 127.04529840000001, 37.5503131375 ] ]
+      },
+      "fromDistanceMeters" : 1569.101845354727,
+      "toDistanceMeters" : 1579.557446888361,
+      "distanceMeters" : 10.45560153363408
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04529840000001, 37.5503131375 ], [ 127.04533616, 37.5503328075 ] ]
+      },
+      "fromDistanceMeters" : 1579.557446888361,
+      "toDistanceMeters" : 1583.5405331868883,
+      "distanceMeters" : 3.983086298527269
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04533616, 37.5503328075 ], [ 127.04542584, 37.55037952375 ] ]
+      },
+      "fromDistanceMeters" : 1583.5405331868883,
+      "toDistanceMeters" : 1593.0003631458906,
+      "distanceMeters" : 9.459829959002263
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04542584, 37.55037952375 ], [ 127.04544, 37.5503869 ], [ 127.0454655, 37.5504021 ], [ 127.0456254897436, 37.55008874615385 ] ]
+      },
+      "fromDistanceMeters" : 1593.0003631458906,
+      "toDistanceMeters" : 1634.8963526238012,
+      "distanceMeters" : 41.89598947791069
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0456254897436, 37.55008874615385 ], [ 127.0456297, 37.5500805 ], [ 127.0457091, 37.5500064 ], [ 127.0461258, 37.5497596 ], [ 127.046354, 37.5496245 ], [ 127.04617651923077, 37.549422015384614 ] ]
+      },
+      "fromDistanceMeters" : 1634.8963526238012,
+      "toDistanceMeters" : 1745.0769321803177,
+      "distanceMeters" : 110.18057955651648
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04617651923077, 37.549422015384614 ], [ 127.04607003076923, 37.54930052461538 ] ]
+      },
+      "fromDistanceMeters" : 1745.0769321803177,
+      "toDistanceMeters" : 1761.5277687623416,
+      "distanceMeters" : 16.45083658202384
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04607003076923, 37.54930052461538 ], [ 127.04596676923077, 37.54918271538462 ] ]
+      },
+      "fromDistanceMeters" : 1761.5277687623416,
+      "toDistanceMeters" : 1777.4800951449101,
+      "distanceMeters" : 15.952326382568572
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04596676923077, 37.54918271538462 ], [ 127.04595708846153, 37.54917167076923 ] ]
+      },
+      "fromDistanceMeters" : 1777.4800951449101,
+      "toDistanceMeters" : 1778.975625743276,
+      "distanceMeters" : 1.4955305983658036
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04595708846153, 37.54917167076923 ], [ 127.0459345, 37.5491459 ], [ 127.0467365, 37.5485439 ], [ 127.0467829, 37.5484393 ], [ 127.0467554, 37.548436 ], [ 127.0466108, 37.5484397 ], [ 127.04657733846153, 37.548440553846156 ] ]
+      },
+      "fromDistanceMeters" : 1778.975625743276,
+      "toDistanceMeters" : 1910.3173929433658,
+      "distanceMeters" : 131.34176720008986
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04657733846153, 37.548440553846156 ], [ 127.04653272307692, 37.54844169230769 ] ]
+      },
+      "fromDistanceMeters" : 1910.3173929433658,
+      "toDistanceMeters" : 1914.2527096595375,
+      "distanceMeters" : 3.9353167161716556
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04653272307692, 37.54844169230769 ], [ 127.0464658, 37.5484434 ], [ 127.0461833, 37.5484989 ], [ 127.0458424, 37.5486563 ], [ 127.0455696, 37.5486936 ], [ 127.045488204, 37.548654704 ] ]
+      },
+      "fromDistanceMeters" : 1914.2527096595375,
+      "toDistanceMeters" : 2013.3758621876952,
+      "distanceMeters" : 99.12315252815779
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.045488204, 37.548654704 ], [ 127.04545947599999, 37.548640976 ] ]
+      },
+      "fromDistanceMeters" : 2013.3758621876952,
+      "toDistanceMeters" : 2016.3329638950174,
+      "distanceMeters" : 2.957101707322181
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04545947599999, 37.548640976 ], [ 127.0454499, 37.5486364 ], [ 127.04517467528089, 37.54841761573034 ] ]
+      },
+      "fromDistanceMeters" : 2016.3329638950174,
+      "toDistanceMeters" : 2051.6780400715797,
+      "distanceMeters" : 35.345076176562316
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04517467528089, 37.54841761573034 ], [ 127.04514675393258, 37.548395420224715 ] ]
+      },
+      "fromDistanceMeters" : 2051.6780400715797,
+      "toDistanceMeters" : 2055.1637738288578,
+      "distanceMeters" : 3.4857337572780125
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04514675393258, 37.548395420224715 ], [ 127.0450949, 37.5483542 ], [ 127.0450317, 37.5484044 ], [ 127.0449231, 37.548374 ], [ 127.0446922, 37.5483394 ], [ 127.0446922, 37.548186 ], [ 127.0446918, 37.548119 ], [ 127.044691, 37.5480013 ], [ 127.04469098, 37.5479968 ] ]
+      },
+      "fromDistanceMeters" : 2055.1637738288578,
+      "toDistanceMeters" : 2138.4897137768016,
+      "distanceMeters" : 83.32593994794388
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04469098, 37.5479968 ], [ 127.0446909, 37.5479788 ] ]
+      },
+      "fromDistanceMeters" : 2138.4897137768016,
+      "toDistanceMeters" : 2140.491237647149,
+      "distanceMeters" : 2.001523870347228
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0446909, 37.5479788 ], [ 127.04468, 37.5479699 ], [ 127.04643205231608, 37.54738359373297 ] ]
+      },
+      "fromDistanceMeters" : 2140.491237647149,
+      "toDistanceMeters" : 2309.527582435768,
+      "distanceMeters" : 169.03634478861932
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04643205231608, 37.54738359373297 ], [ 127.04657805667576, 37.54733473487738 ] ]
+      },
+      "fromDistanceMeters" : 2309.527582435768,
+      "toDistanceMeters" : 2323.498992849512,
+      "distanceMeters" : 13.971410413743797
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04657805667576, 37.54733473487738 ], [ 127.0465937, 37.5473295 ], [ 127.046757, 37.5472749 ], [ 127.04680395283019, 37.54725918396226 ] ]
+      },
+      "fromDistanceMeters" : 2323.498992849512,
+      "toDistanceMeters" : 2345.1136189230615,
+      "distanceMeters" : 21.614626073549516
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04680395283019, 37.54725918396226 ], [ 127.04683003773584, 37.547250452830184 ] ]
+      },
+      "fromDistanceMeters" : 2345.1136189230615,
+      "toDistanceMeters" : 2347.609832319644,
+      "distanceMeters" : 2.496213396582334
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04683003773584, 37.547250452830184 ], [ 127.04688742452831, 37.54723124433962 ] ]
+      },
+      "fromDistanceMeters" : 2347.609832319644,
+      "toDistanceMeters" : 2353.101501792125,
+      "distanceMeters" : 5.491669472481135
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04688742452831, 37.54723124433962 ], [ 127.04691872641509, 37.547220766981134 ] ]
+      },
+      "fromDistanceMeters" : 2353.101501792125,
+      "toDistanceMeters" : 2356.0969578680238,
+      "distanceMeters" : 2.995456075898801
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04691872641509, 37.547220766981134 ], [ 127.04708566981132, 37.547164887735846 ] ]
+      },
+      "fromDistanceMeters" : 2356.0969578680238,
+      "toDistanceMeters" : 2372.0727236061507,
+      "distanceMeters" : 15.975765738126938
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04708566981132, 37.547164887735846 ], [ 127.04712218867924, 37.54715266415094 ] ]
+      },
+      "fromDistanceMeters" : 2372.0727236061507,
+      "toDistanceMeters" : 2375.567422361366,
+      "distanceMeters" : 3.4946987552152677
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04712218867924, 37.54715266415094 ], [ 127.04731, 37.5470898 ], [ 127.0479634682081, 37.546882430057806 ] ]
+      },
+      "fromDistanceMeters" : 2375.567422361366,
+      "toDistanceMeters" : 2455.5941022043976,
+      "distanceMeters" : 80.02667984303162
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.0479634682081, 37.546882430057806 ], [ 127.04805233988439, 37.54685422774567 ] ]
+      },
+      "fromDistanceMeters" : 2455.5941022043976,
+      "toDistanceMeters" : 2464.0334385051165,
+      "distanceMeters" : 8.439336300718878
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04805233988439, 37.54685422774567 ], [ 127.0482144, 37.5468028 ], [ 127.04861064587156, 37.54667701651376 ] ]
+      },
+      "fromDistanceMeters" : 2464.0334385051165,
+      "toDistanceMeters" : 2517.052437190607,
+      "distanceMeters" : 53.018998685490715
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04861064587156, 37.54667701651376 ], [ 127.0487827, 37.5466224 ], [ 127.04881922962963, 37.54661081111111 ] ]
+      },
+      "fromDistanceMeters" : 2517.052437190607,
+      "toDistanceMeters" : 2536.8603808728435,
+      "distanceMeters" : 19.807943682236328
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04881922962963, 37.54661081111111 ], [ 127.04925758518519, 37.546471744444446 ] ]
+      },
+      "fromDistanceMeters" : 2536.8603808728435,
+      "toDistanceMeters" : 2578.4855760170335,
+      "distanceMeters" : 41.62519514419
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04925758518519, 37.546471744444446 ], [ 127.04928367777778, 37.54646346666667 ] ]
+      },
+      "fromDistanceMeters" : 2578.4855760170335,
+      "toDistanceMeters" : 2580.9632662041877,
+      "distanceMeters" : 2.477690187154167
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.04928367777778, 37.54646346666667 ], [ 127.0493463, 37.5464436 ], [ 127.049214, 37.5461655 ], [ 127.0491398, 37.5460107 ], [ 127.0493971, 37.5459195 ], [ 127.0496778, 37.5458251 ], [ 127.0501343, 37.5457116 ], [ 127.05061377747748, 37.54559047447447 ] ]
+      },
+      "fromDistanceMeters" : 2580.9632662041877,
+      "toDistanceMeters" : 2776.647938104428,
+      "distanceMeters" : 195.68467190024012
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05061377747748, 37.54559047447447 ], [ 127.05078078648648, 37.545548284684685 ] ]
+      },
+      "fromDistanceMeters" : 2776.647938104428,
+      "toDistanceMeters" : 2792.101286930182,
+      "distanceMeters" : 15.453348825754347
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05078078648648, 37.545548284684685 ], [ 127.05078617387387, 37.54554692372372 ] ]
+      },
+      "fromDistanceMeters" : 2792.101286930182,
+      "toDistanceMeters" : 2792.5997820535936,
+      "distanceMeters" : 0.49849512341143054
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05078617387387, 37.54554692372372 ], [ 127.05083466036035, 37.545534675075075 ] ]
+      },
+      "fromDistanceMeters" : 2792.5997820535936,
+      "toDistanceMeters" : 2797.0862381642964,
+      "distanceMeters" : 4.486456110702875
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05083466036035, 37.545534675075075 ], [ 127.05121177747748, 37.545439407807805 ] ]
+      },
+      "fromDistanceMeters" : 2797.0862381642964,
+      "toDistanceMeters" : 2831.9808968030966,
+      "distanceMeters" : 34.89465863880014
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05121177747748, 37.545439407807805 ], [ 127.05137878648648, 37.54539721801802 ] ]
+      },
+      "fromDistanceMeters" : 2831.9808968030966,
+      "toDistanceMeters" : 2847.434245628851,
+      "distanceMeters" : 15.453348825754347
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05137878648648, 37.54539721801802 ], [ 127.05180439009008, 37.5452897021021 ] ]
+      },
+      "fromDistanceMeters" : 2847.434245628851,
+      "toDistanceMeters" : 2886.815360378354,
+      "distanceMeters" : 39.38111474950301
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05180439009008, 37.5452897021021 ], [ 127.0519283, 37.5452584 ], [ 127.0520029, 37.5451388 ], [ 127.05212016567165, 37.545096301492535 ] ]
+      },
+      "fromDistanceMeters" : 2886.815360378354,
+      "toDistanceMeters" : 2924.4845362266888,
+      "distanceMeters" : 37.66917584833482
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05212016567165, 37.545096301492535 ], [ 127.0523445, 37.545015 ], [ 127.05265, 37.5449043 ], [ 127.0525882, 37.5447072 ], [ 127.0526251, 37.5447262 ], [ 127.052927, 37.5447197 ], [ 127.0530301, 37.5447666 ], [ 127.0531656, 37.5447934 ], [ 127.0533858, 37.5452646 ], [ 127.054065, 37.5450538 ], [ 127.05436493121951, 37.54495929121951 ] ]
+      },
+      "fromDistanceMeters" : 2924.4845362266888,
+      "toDistanceMeters" : 3200.3613854402347,
+      "distanceMeters" : 275.87684921354594
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05436493121951, 37.54495929121951 ], [ 127.05438071707317, 37.54495431707317 ] ]
+      },
+      "fromDistanceMeters" : 3200.3613854402347,
+      "toDistanceMeters" : 3201.859006466155,
+      "distanceMeters" : 1.4976210259201252
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05438071707317, 37.54495431707317 ], [ 127.05497531756097, 37.544766957560974 ] ]
+      },
+      "fromDistanceMeters" : 3201.859006466155,
+      "toDistanceMeters" : 3258.2693984424795,
+      "distanceMeters" : 56.41039197632472
+    }, {
+      "state" : "SUNLIGHT",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05497531756097, 37.544766957560974 ], [ 127.05504898487806, 37.54474374487805 ] ]
+      },
+      "fromDistanceMeters" : 3258.2693984424795,
+      "toDistanceMeters" : 3265.25829656344,
+      "distanceMeters" : 6.9888981209605845
+    }, {
+      "state" : "SHADE",
+      "geometry" : {
+        "type" : "LineString",
+        "coordinates" : [ [ 127.05504898487806, 37.54474374487805 ], [ 127.0551437, 37.5447139 ], [ 127.0553223, 37.5446577 ] ]
+      },
+      "fromDistanceMeters" : 3265.25829656344,
+      "toDistanceMeters" : 3291.184871368084,
+      "distanceMeters" : 25.92657480464368
+    } ],
+    "guidance" : {
+      "status" : "AVAILABLE",
+      "metadataStatus" : "OSM_TAGS",
+      "modelVersion" : "walking-guidance-v1-topology-look10m",
+      "language" : "ko",
+      "steps" : [ {
+        "index" : 0,
+        "type" : "DEPART",
+        "coordinate" : {
+          "longitude" : 127.0373961,
+          "latitude" : 37.5445572
+        },
+        "geometryIndex" : 0,
+        "distanceFromStartMeters" : 0.0,
+        "distanceToNextStepMeters" : 67.2084177263723,
+        "durationToNextStepSeconds" : 48.00601266169451,
+        "instruction" : "경로를 따라 출발하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : null,
+        "bearingAfterDegrees" : 346.9774139029144,
+        "crossing" : null
+      }, {
+        "index" : 1,
+        "type" : "KEEP_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0373497,
+          "latitude" : 37.5451557
+        },
+        "geometryIndex" : 6,
+        "distanceFromStartMeters" : 67.2084177263723,
+        "distanceToNextStepMeters" : 33.54896755035607,
+        "durationToNextStepSeconds" : 23.963548250254348,
+        "instruction" : "갈림길에서 오른쪽 길을 따라 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 7.257590143353468,
+        "bearingAfterDegrees" : 11.01285358121919,
+        "crossing" : null
+      }, {
+        "index" : 2,
+        "type" : "KEEP_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0374562,
+          "latitude" : 37.5454446
+        },
+        "geometryIndex" : 9,
+        "distanceFromStartMeters" : 100.75738527672837,
+        "distanceToNextStepMeters" : 15.91110563598609,
+        "durationToNextStepSeconds" : 11.365075454275782,
+        "instruction" : "갈림길에서 오른쪽 길을 따라 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 20.62219658896879,
+        "bearingAfterDegrees" : 28.206183629191628,
+        "crossing" : null
+      }, {
+        "index" : 3,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0375415,
+          "latitude" : 37.5455707
+        },
+        "geometryIndex" : 10,
+        "distanceFromStartMeters" : 116.66849091271446,
+        "distanceToNextStepMeters" : 57.99610097449248,
+        "durationToNextStepSeconds" : 41.425786410351776,
+        "instruction" : "갈림길에서 계속 직진하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 28.206168631834032,
+        "bearingAfterDegrees" : 34.978274260701596,
+        "crossing" : null
+      }, {
+        "index" : 4,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0379932,
+          "latitude" : 37.5459461
+        },
+        "geometryIndex" : 15,
+        "distanceFromStartMeters" : 174.66459188720694,
+        "distanceToNextStepMeters" : 92.85467076226405,
+        "durationToNextStepSeconds" : 66.32476483018858,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 52.35017847752238,
+        "bearingAfterDegrees" : 56.29704215491415,
+        "crossing" : null
+      }, {
+        "index" : 5,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0389779,
+          "latitude" : 37.5461805
+        },
+        "geometryIndex" : 22,
+        "distanceFromStartMeters" : 267.519262649471,
+        "distanceToNextStepMeters" : 61.551120478163,
+        "durationToNextStepSeconds" : 43.96508605583074,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 89.82698100798115,
+        "bearingAfterDegrees" : 19.121755597573838,
+        "crossing" : null
+      }, {
+        "index" : 6,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0392066,
+          "latitude" : 37.5467035
+        },
+        "geometryIndex" : 23,
+        "distanceFromStartMeters" : 329.070383127634,
+        "distanceToNextStepMeters" : 88.36493512966877,
+        "durationToNextStepSeconds" : 63.117810806906306,
+        "instruction" : "갈림길에서 계속 직진하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 19.121651396043035,
+        "bearingAfterDegrees" : 19.273780719992658,
+        "crossing" : null
+      }, {
+        "index" : 7,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0395902,
+          "latitude" : 37.5474173
+        },
+        "geometryIndex" : 27,
+        "distanceFromStartMeters" : 417.43531825730275,
+        "distanceToNextStepMeters" : 29.406628373503622,
+        "durationToNextStepSeconds" : 21.004734552502555,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 서울숲2길 방면으로 진행하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 23.1428070530672,
+        "bearingAfterDegrees" : 109.66588726426062,
+        "crossing" : null
+      }, {
+        "index" : 8,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0399043,
+          "latitude" : 37.5473283
+        },
+        "geometryIndex" : 28,
+        "distanceFromStartMeters" : 446.8419466308064,
+        "distanceToNextStepMeters" : 2.8705136087585856,
+        "durationToNextStepSeconds" : 2.050366863399006,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.66587295348529,
+        "bearingAfterDegrees" : 109.9641490324151,
+        "crossing" : null
+      }, {
+        "index" : 9,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.039935,
+          "latitude" : 37.5473197
+        },
+        "geometryIndex" : 29,
+        "distanceFromStartMeters" : 449.71246023956496,
+        "distanceToNextStepMeters" : 25.18917579460475,
+        "durationToNextStepSeconds" : 17.99226842471768,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.60658353102087,
+        "bearingAfterDegrees" : 110.1673993067601,
+        "crossing" : null
+      }, {
+        "index" : 10,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0402032,
+          "latitude" : 37.5472416
+        },
+        "geometryIndex" : 30,
+        "distanceFromStartMeters" : 474.9016360341697,
+        "distanceToNextStepMeters" : 14.54179067201352,
+        "durationToNextStepSeconds" : 10.38699333715249,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 110.16738759189525,
+        "bearingAfterDegrees" : 107.85611409305801,
+        "crossing" : null
+      }, {
+        "index" : 11,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0403602,
+          "latitude" : 37.5472015
+        },
+        "geometryIndex" : 31,
+        "distanceFromStartMeters" : 489.44342670618323,
+        "distanceToNextStepMeters" : 25.525183756851902,
+        "durationToNextStepSeconds" : 18.23227411203709,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 107.85611128345295,
+        "bearingAfterDegrees" : 109.33419005522796,
+        "crossing" : null
+      }, {
+        "index" : 12,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0406334,
+          "latitude" : 37.5471255
+        },
+        "geometryIndex" : 32,
+        "distanceFromStartMeters" : 514.9686104630351,
+        "distanceToNextStepMeters" : 25.5252069274286,
+        "durationToNextStepSeconds" : 18.232290662448975,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.33417895528072,
+        "bearingAfterDegrees" : 109.3341718017752,
+        "crossing" : null
+      }, {
+        "index" : 13,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0409066,
+          "latitude" : 37.5470495
+        },
+        "geometryIndex" : 33,
+        "distanceFromStartMeters" : 540.4938173904637,
+        "distanceToNextStepMeters" : 29.774210706034864,
+        "durationToNextStepSeconds" : 21.267293361453426,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.33416070950898,
+        "bearingAfterDegrees" : 109.3225651658475,
+        "crossing" : null
+      }, {
+        "index" : 14,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0412253,
+          "latitude" : 37.5469609
+        },
+        "geometryIndex" : 34,
+        "distanceFromStartMeters" : 570.2680280964986,
+        "distanceToNextStepMeters" : 37.46379070452281,
+        "durationToNextStepSeconds" : 26.759850503230552,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.32255104915998,
+        "bearingAfterDegrees" : 109.32579174114755,
+        "crossing" : null
+      }, {
+        "index" : 15,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0416263,
+          "latitude" : 37.5468494
+        },
+        "geometryIndex" : 35,
+        "distanceFromStartMeters" : 607.7318188010214,
+        "distanceToNextStepMeters" : 22.227916159235065,
+        "durationToNextStepSeconds" : 15.877082970882213,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.32577212684788,
+        "bearingAfterDegrees" : 109.3394909000342,
+        "crossing" : null
+      }, {
+        "index" : 16,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0418642,
+          "latitude" : 37.5467832
+        },
+        "geometryIndex" : 36,
+        "distanceFromStartMeters" : 629.9597349602565,
+        "distanceToNextStepMeters" : 35.762064245717056,
+        "durationToNextStepSeconds" : 25.544331604083595,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.3394821552082,
+        "bearingAfterDegrees" : 109.31912523766056,
+        "crossing" : null
+      }, {
+        "index" : 17,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.042247,
+          "latitude" : 37.5466768
+        },
+        "geometryIndex" : 37,
+        "distanceFromStartMeters" : 665.7217992059735,
+        "distanceToNextStepMeters" : 32.629197815541715,
+        "durationToNextStepSeconds" : 23.306569868244026,
+        "instruction" : "갈림길에서 서울숲2길 방면으로 계속 직진하세요.",
+        "streetName" : "서울숲2길",
+        "bearingBeforeDegrees" : 109.31910684490708,
+        "bearingAfterDegrees" : 109.30277236338299,
+        "crossing" : null
+      }, {
+        "index" : 18,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0425963,
+          "latitude" : 37.5465798
+        },
+        "geometryIndex" : 38,
+        "distanceFromStartMeters" : 698.3509970215152,
+        "distanceToNextStepMeters" : 85.7841451776643,
+        "durationToNextStepSeconds" : 61.27438941261738,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 서울숲4길 방면으로 진행하세요.",
+        "streetName" : "서울숲4길",
+        "bearingBeforeDegrees" : 109.3027562339845,
+        "bearingAfterDegrees" : 17.688010022585445,
+        "crossing" : null
+      }, {
+        "index" : 19,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.042914,
+          "latitude" : 37.5473088
+        },
+        "geometryIndex" : 41,
+        "distanceFromStartMeters" : 784.1351421991795,
+        "distanceToNextStepMeters" : 10.870062420383192,
+        "durationToNextStepSeconds" : 7.764330300273741,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 서울숲4길 방면으로 진행하세요.",
+        "streetName" : "서울숲4길",
+        "bearingBeforeDegrees" : 16.8852205980308,
+        "bearingAfterDegrees" : 110.35292077700637,
+        "crossing" : null
+      }, {
+        "index" : 20,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0430296,
+          "latitude" : 37.5472748
+        },
+        "geometryIndex" : 42,
+        "distanceFromStartMeters" : 795.0052046195627,
+        "distanceToNextStepMeters" : 35.26114866401895,
+        "durationToNextStepSeconds" : 25.1865347600135,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 110.35292009869636,
+        "bearingAfterDegrees" : 18.226774648242667,
+        "crossing" : null
+      }, {
+        "index" : 21,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0431547,
+          "latitude" : 37.547576
+        },
+        "geometryIndex" : 43,
+        "distanceFromStartMeters" : 830.2663532835817,
+        "distanceToNextStepMeters" : 90.84757249427832,
+        "durationToNextStepSeconds" : 64.89112321019877,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 서울숲6길 방면으로 진행하세요.",
+        "streetName" : "서울숲6길",
+        "bearingBeforeDegrees" : 18.226725374881653,
+        "bearingAfterDegrees" : 110.7080419268795,
+        "crossing" : null
+      }, {
+        "index" : 22,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0441186,
+          "latitude" : 37.5472871
+        },
+        "geometryIndex" : 44,
+        "distanceFromStartMeters" : 921.11392577786,
+        "distanceToNextStepMeters" : 8.868036952563898,
+        "durationToNextStepSeconds" : 6.334312108974245,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 왕십리로5길 방면으로 진행하세요.",
+        "streetName" : "왕십리로5길",
+        "bearingBeforeDegrees" : 110.70797655703456,
+        "bearingAfterDegrees" : 343.98510821418915,
+        "crossing" : null
+      }, {
+        "index" : 23,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0440906,
+          "latitude" : 37.5473637
+        },
+        "geometryIndex" : 45,
+        "distanceFromStartMeters" : 929.9819627304239,
+        "distanceToNextStepMeters" : 137.444749495088,
+        "durationToNextStepSeconds" : 98.17482106791988,
+        "instruction" : "갈림길에서 왕십리로5길 방면으로 계속 직진하세요.",
+        "streetName" : "왕십리로5길",
+        "bearingBeforeDegrees" : 350.14806543804565,
+        "bearingAfterDegrees" : 345.14045839663504,
+        "crossing" : null
+      }, {
+        "index" : 24,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0436602,
+          "latitude" : 37.5485513
+        },
+        "geometryIndex" : 47,
+        "distanceFromStartMeters" : 1067.426712225512,
+        "distanceToNextStepMeters" : 7.215607472071724,
+        "durationToNextStepSeconds" : 5.154005337194121,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 왕십리로11길 방면으로 진행하세요.",
+        "streetName" : "왕십리로11길",
+        "bearingBeforeDegrees" : 342.0846179182711,
+        "bearingAfterDegrees" : 293.43036603845735,
+        "crossing" : null
+      }, {
+        "index" : 25,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0435851,
+          "latitude" : 37.5485771
+        },
+        "geometryIndex" : 48,
+        "distanceFromStartMeters" : 1074.6423196975836,
+        "distanceToNextStepMeters" : 154.10221842138594,
+        "durationToNextStepSeconds" : 110.073013158133,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 왕십리로11길 방면으로 진행하세요.",
+        "streetName" : "왕십리로11길",
+        "bearingBeforeDegrees" : 306.4271963909431,
+        "bearingAfterDegrees" : 293.43790064424053,
+        "crossing" : null
+      }, {
+        "index" : 26,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0423588,
+          "latitude" : 37.54936
+        },
+        "geometryIndex" : 51,
+        "distanceFromStartMeters" : 1228.7445381189696,
+        "distanceToNextStepMeters" : 58.707123657482725,
+        "durationToNextStepSeconds" : 41.933659755344934,
+        "instruction" : "갈림길에서 왕십리로11길 방면으로 계속 직진하세요.",
+        "streetName" : "왕십리로11길",
+        "bearingBeforeDegrees" : 351.0767295108024,
+        "bearingAfterDegrees" : 351.0793060369093,
+        "crossing" : null
+      }, {
+        "index" : 27,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0422065,
+          "latitude" : 37.5498733
+        },
+        "geometryIndex" : 53,
+        "distanceFromStartMeters" : 1287.4516617764523,
+        "distanceToNextStepMeters" : 84.31837934777218,
+        "durationToNextStepSeconds" : 60.22741381983724,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 왕십리로13길 방면으로 진행하세요.",
+        "streetName" : "왕십리로13길",
+        "bearingBeforeDegrees" : 344.8778821187166,
+        "bearingAfterDegrees" : 95.48948471858421,
+        "crossing" : null
+      }, {
+        "index" : 28,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0431589,
+          "latitude" : 37.5498163
+        },
+        "geometryIndex" : 56,
+        "distanceFromStartMeters" : 1371.7700411242245,
+        "distanceToNextStepMeters" : 117.80968439130197,
+        "durationToNextStepSeconds" : 84.1497745652157,
+        "instruction" : "갈림길에서 왕십리로13길 방면으로 계속 직진하세요.",
+        "streetName" : "왕십리로13길",
+        "bearingBeforeDegrees" : 88.674418112958,
+        "bearingAfterDegrees" : 81.9873933337256,
+        "crossing" : null
+      }, {
+        "index" : 29,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0444454,
+          "latitude" : 37.5498688
+        },
+        "geometryIndex" : 62,
+        "distanceFromStartMeters" : 1489.5797255155264,
+        "distanceToNextStepMeters" : 4.126403901539561,
+        "durationToNextStepSeconds" : 2.947431358242511,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : "왕십리로16길",
+        "bearingBeforeDegrees" : 56.694831029319744,
+        "bearingAfterDegrees" : 56.66265453747582,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 30,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0444845,
+          "latitude" : 37.5498892
+        },
+        "geometryIndex" : 63,
+        "distanceFromStartMeters" : 1493.706129417066,
+        "distanceToNextStepMeters" : 8.884152965730891,
+        "durationToNextStepSeconds" : 6.345823546950669,
+        "instruction" : "갈림길에서 왕십리로16길 방면으로 계속 직진하세요.",
+        "streetName" : "왕십리로16길",
+        "bearingBeforeDegrees" : 56.67713490009402,
+        "bearingAfterDegrees" : 56.67363992192912,
+        "crossing" : null
+      }, {
+        "index" : 31,
+        "type" : "KEEP_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0445687,
+          "latitude" : 37.5499331
+        },
+        "geometryIndex" : 64,
+        "distanceFromStartMeters" : 1502.5902823827969,
+        "distanceToNextStepMeters" : 52.07287513978645,
+        "durationToNextStepSeconds" : 37.19491081413321,
+        "instruction" : "갈림길에서 오른쪽 길을 따라 왕십리로16길 방면으로 진행하세요.",
+        "streetName" : "왕십리로16길",
+        "bearingBeforeDegrees" : 56.66813806227805,
+        "bearingAfterDegrees" : 56.70124720572761,
+        "crossing" : null
+      }, {
+        "index" : 32,
+        "type" : "KEEP_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0450624,
+          "latitude" : 37.5501902
+        },
+        "geometryIndex" : 65,
+        "distanceFromStartMeters" : 1554.6631575225833,
+        "distanceToNextStepMeters" : 42.64337537499182,
+        "durationToNextStepSeconds" : 30.459553839279806,
+        "instruction" : "갈림길에서 오른쪽 길을 따라 왕십리로16길 방면으로 진행하세요.",
+        "streetName" : "왕십리로16길",
+        "bearingBeforeDegrees" : 56.70117393717544,
+        "bearingAfterDegrees" : 56.693078764018594,
+        "crossing" : null
+      }, {
+        "index" : 33,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0454655,
+          "latitude" : 37.5504021
+        },
+        "geometryIndex" : 67,
+        "distanceFromStartMeters" : 1597.3065328975752,
+        "distanceToNextStepMeters" : 95.24464027101726,
+        "durationToNextStepSeconds" : 68.03188590786931,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 왕십리로16길 방면으로 진행하세요.",
+        "streetName" : "왕십리로16길",
+        "bearingBeforeDegrees" : 55.67211106038849,
+        "bearingAfterDegrees" : 157.96233946524274,
+        "crossing" : null
+      }, {
+        "index" : 34,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0461258,
+          "latitude" : 37.5497596
+        },
+        "geometryIndex" : 70,
+        "distanceFromStartMeters" : 1692.5511731685924,
+        "distanceToNextStepMeters" : 25.107698041694903,
+        "durationToNextStepSeconds" : 17.934070029782106,
+        "instruction" : "갈림길에서 아차산로1길 방면으로 계속 직진하세요.",
+        "streetName" : "아차산로1길",
+        "bearingBeforeDegrees" : 126.76123616988974,
+        "bearingAfterDegrees" : 126.74970799551915,
+        "crossing" : null
+      }, {
+        "index" : 35,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.046354,
+          "latitude" : 37.5496245
+        },
+        "geometryIndex" : 71,
+        "distanceFromStartMeters" : 1717.6588712102873,
+        "distanceToNextStepMeters" : 64.806325929173,
+        "durationToNextStepSeconds" : 46.29023280655201,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 아차산로1길 방면으로 진행하세요.",
+        "streetName" : "아차산로1길",
+        "bearingBeforeDegrees" : 126.74967803432122,
+        "bearingAfterDegrees" : 214.7963803978082,
+        "crossing" : null
+      }, {
+        "index" : 36,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0459345,
+          "latitude" : 37.5491459
+        },
+        "geometryIndex" : 72,
+        "distanceFromStartMeters" : 1782.4651971394603,
+        "distanceToNextStepMeters" : 109.69416916702676,
+        "durationToNextStepSeconds" : 78.35297797644762,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 아차산로1가길 방면으로 진행하세요.",
+        "streetName" : "아차산로1가길",
+        "bearingBeforeDegrees" : 214.7965262001488,
+        "bearingAfterDegrees" : 133.43353801202863,
+        "crossing" : null
+      }, {
+        "index" : 37,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0467829,
+          "latitude" : 37.5484393
+        },
+        "geometryIndex" : 74,
+        "distanceFromStartMeters" : 1892.159366306487,
+        "distanceToNextStepMeters" : 15.20653909974385,
+        "durationToNextStepSeconds" : 10.861813642674178,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 왕십리로14길 방면으로 진행하세요.",
+        "streetName" : "왕십리로14길",
+        "bearingBeforeDegrees" : 160.62328319625158,
+        "bearingAfterDegrees" : 269.2904083321257,
+        "crossing" : null
+      }, {
+        "index" : 38,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0466108,
+          "latitude" : 37.5484397
+        },
+        "geometryIndex" : 76,
+        "distanceFromStartMeters" : 1907.365905406231,
+        "distanceToNextStepMeters" : 97.6315019440508,
+        "durationToNextStepSeconds" : 69.73678710289323,
+        "instruction" : "갈림길에서 왕십리로14길 방면으로 계속 직진하세요.",
+        "streetName" : "왕십리로14길",
+        "bearingBeforeDegrees" : 271.84853969459135,
+        "bearingAfterDegrees" : 271.84344397097715,
+        "crossing" : null
+      }, {
+        "index" : 39,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0455696,
+          "latitude" : 37.5486936
+        },
+        "geometryIndex" : 80,
+        "distanceFromStartMeters" : 2004.9974073502817,
+        "distanceToNextStepMeters" : 12.321257113844695,
+        "durationToNextStepSeconds" : 8.800897938460594,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 아차산로1길 방면으로 진행하세요.",
+        "streetName" : "아차산로1길",
+        "bearingBeforeDegrees" : 279.7848540754575,
+        "bearingAfterDegrees" : 238.9216470278732,
+        "crossing" : null
+      }, {
+        "index" : 40,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0454499,
+          "latitude" : 37.5486364
+        },
+        "geometryIndex" : 81,
+        "distanceFromStartMeters" : 2017.3186644641264,
+        "distanceToNextStepMeters" : 44.31861491397285,
+        "durationToNextStepSeconds" : 31.656153509980413,
+        "instruction" : "갈림길에서 아차산로1길 방면으로 계속 직진하세요.",
+        "streetName" : "아차산로1길",
+        "bearingBeforeDegrees" : 238.92165068834038,
+        "bearingAfterDegrees" : 224.92449905724797,
+        "crossing" : null
+      }, {
+        "index" : 41,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0450949,
+          "latitude" : 37.5483542
+        },
+        "geometryIndex" : 82,
+        "distanceFromStartMeters" : 2061.6372793780993,
+        "distanceToNextStepMeters" : 7.8868548752525385,
+        "durationToNextStepSeconds" : 5.63346776803769,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 진행하세요. 횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 224.9245830438463,
+        "bearingAfterDegrees" : 302.8193658533424,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 42,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0450317,
+          "latitude" : 37.5484044
+        },
+        "geometryIndex" : 83,
+        "distanceFromStartMeters" : 2069.524134253352,
+        "distanceToNextStepMeters" : 10.153375763292388,
+        "durationToNextStepSeconds" : 7.252411259494693,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 300.04521975365685,
+        "bearingAfterDegrees" : 250.55351837288595,
+        "crossing" : null
+      }, {
+        "index" : 43,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0449231,
+          "latitude" : 37.548374
+        },
+        "geometryIndex" : 84,
+        "distanceFromStartMeters" : 2079.677510016644,
+        "distanceToNextStepMeters" : 45.22397181612632,
+        "durationToNextStepSeconds" : 32.30283701151893,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 250.55351848370063,
+        "bearingAfterDegrees" : 259.2972498595511,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 44,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0446918,
+          "latitude" : 37.548119
+        },
+        "geometryIndex" : 87,
+        "distanceFromStartMeters" : 2124.9014818327705,
+        "distanceToNextStepMeters" : 13.087850976446589,
+        "durationToNextStepSeconds" : 9.3484649831762,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 180.20204893485115,
+        "bearingAfterDegrees" : 180.30875856257524,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 45,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.044691,
+          "latitude" : 37.5480013
+        },
+        "geometryIndex" : 88,
+        "distanceFromStartMeters" : 2137.989332809217,
+        "distanceToNextStepMeters" : 3.881324661627332,
+        "durationToNextStepSeconds" : 2.772374758304977,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 180.3087586775878,
+        "bearingAfterDegrees" : 141.51500302580575,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 46,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.04468,
+          "latitude" : 37.5479699
+        },
+        "geometryIndex" : 90,
+        "distanceFromStartMeters" : 2141.8706574708444,
+        "distanceToNextStepMeters" : 183.12527220876746,
+        "durationToNextStepSeconds" : 130.80376586340526,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 185.95678518285376,
+        "bearingAfterDegrees" : 112.88337591817105,
+        "crossing" : null
+      }, {
+        "index" : 47,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0465937,
+          "latitude" : 37.5473295
+        },
+        "geometryIndex" : 91,
+        "distanceFromStartMeters" : 2324.995929679612,
+        "distanceToNextStepMeters" : 15.624505129663703,
+        "durationToNextStepSeconds" : 11.160360806902645,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 112.88320919928248,
+        "bearingAfterDegrees" : 112.86566964474594,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 48,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.046757,
+          "latitude" : 37.5472749
+        },
+        "geometryIndex" : 92,
+        "distanceFromStartMeters" : 2340.6204348092756,
+        "distanceToNextStepMeters" : 138.80238165604214,
+        "durationToNextStepSeconds" : 99.14455832574458,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 진행하세요. 횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 112.86566423195711,
+        "bearingAfterDegrees" : 112.88809189178073,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 49,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0482144,
+          "latitude" : 37.5468028
+        },
+        "geometryIndex" : 94,
+        "distanceFromStartMeters" : 2479.4228164653177,
+        "distanceToNextStepMeters" : 53.968798145585424,
+        "durationToNextStepSeconds" : 38.54914153256095,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 111.81353758793915,
+        "bearingAfterDegrees" : 111.81978899772321,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 50,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0487827,
+          "latitude" : 37.5466224
+        },
+        "geometryIndex" : 95,
+        "distanceFromStartMeters" : 2533.391614610903,
+        "distanceToNextStepMeters" : 53.51810804253955,
+        "durationToNextStepSeconds" : 38.2272200303853,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 진행하세요. 횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 111.81975001926389,
+        "bearingAfterDegrees" : 111.80780089564803,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 51,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0493463,
+          "latitude" : 37.5464436
+        },
+        "geometryIndex" : 96,
+        "distanceFromStartMeters" : 2586.9097226534427,
+        "distanceToNextStepMeters" : 33.04995402693703,
+        "durationToNextStepSeconds" : 23.607110019240736,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 상원2길 방면으로 진행하세요. 횡단 지점을 건너세요.",
+        "streetName" : "상원2길",
+        "bearingBeforeDegrees" : 111.80776235596443,
+        "bearingAfterDegrees" : 200.66577826497917,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 52,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.049214,
+          "latitude" : 37.5461655
+        },
+        "geometryIndex" : 97,
+        "distanceFromStartMeters" : 2619.9596766803797,
+        "distanceToNextStepMeters" : 18.414141491322425,
+        "durationToNextStepSeconds" : 13.152958208087512,
+        "instruction" : "갈림길에서 상원2길 방면으로 계속 직진하세요.",
+        "streetName" : "상원2길",
+        "bearingBeforeDegrees" : 200.66582749451044,
+        "bearingAfterDegrees" : 200.8088850076922,
+        "crossing" : null
+      }, {
+        "index" : 53,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0491398,
+          "latitude" : 37.5460107
+        },
+        "geometryIndex" : 98,
+        "distanceFromStartMeters" : 2638.373818171702,
+        "distanceToNextStepMeters" : 24.847836039593403,
+        "durationToNextStepSeconds" : 17.748454313995126,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 상원2길 방면으로 진행하세요.",
+        "streetName" : "상원2길",
+        "bearingBeforeDegrees" : 200.80890306243197,
+        "bearingAfterDegrees" : 114.08700054996086,
+        "crossing" : null
+      }, {
+        "index" : 54,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0493971,
+          "latitude" : 37.5459195
+        },
+        "geometryIndex" : 99,
+        "distanceFromStartMeters" : 2663.2216542112956,
+        "distanceToNextStepMeters" : 26.881432360073177,
+        "durationToNextStepSeconds" : 19.201023114337886,
+        "instruction" : "갈림길에서 상원2길 방면으로 계속 직진하세요.",
+        "streetName" : "상원2길",
+        "bearingBeforeDegrees" : 114.08698494742555,
+        "bearingAfterDegrees" : 112.984702307774,
+        "crossing" : null
+      }, {
+        "index" : 55,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0496778,
+          "latitude" : 37.5458251
+        },
+        "geometryIndex" : 100,
+        "distanceFromStartMeters" : 2690.1030865713687,
+        "distanceToNextStepMeters" : 208.17766164554996,
+        "durationToNextStepSeconds" : 148.6983297468214,
+        "instruction" : "갈림길에서 상원2길 방면으로 계속 직진하세요.",
+        "streetName" : "상원2길",
+        "bearingBeforeDegrees" : 112.98468592796735,
+        "bearingAfterDegrees" : 107.41060238766283,
+        "crossing" : null
+      }, {
+        "index" : 56,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0519283,
+          "latitude" : 37.5452584
+        },
+        "geometryIndex" : 102,
+        "distanceFromStartMeters" : 2898.2807482169187,
+        "distanceToNextStepMeters" : 14.836392181402516,
+        "durationToNextStepSeconds" : 10.597422986716083,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 107.67255443716624,
+        "bearingAfterDegrees" : 153.68524103989307,
+        "crossing" : null
+      }, {
+        "index" : 57,
+        "type" : "KEEP_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0520029,
+          "latitude" : 37.5451388
+        },
+        "geometryIndex" : 103,
+        "distanceFromStartMeters" : 2913.117140398321,
+        "distanceToNextStepMeters" : 33.11371828293841,
+        "durationToNextStepSeconds" : 23.652655916384447,
+        "instruction" : "갈림길에서 왼쪽 길을 따라 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 153.68522913291042,
+        "bearingAfterDegrees" : 114.56448775565678,
+        "crossing" : null
+      }, {
+        "index" : 58,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0523445,
+          "latitude" : 37.545015
+        },
+        "geometryIndex" : 104,
+        "distanceFromStartMeters" : 2946.2308586812596,
+        "distanceToNextStepMeters" : 29.613544874438503,
+        "durationToNextStepSeconds" : 21.15253205317049,
+        "instruction" : "갈림길에서 계속 직진하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 114.56446264444878,
+        "bearingAfterDegrees" : 114.56114101437583,
+        "crossing" : null
+      }, {
+        "index" : 59,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.05265,
+          "latitude" : 37.5449043
+        },
+        "geometryIndex" : 105,
+        "distanceFromStartMeters" : 2975.844403555698,
+        "distanceToNextStepMeters" : 22.58366071240698,
+        "durationToNextStepSeconds" : 16.13118622314778,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 114.5611197107911,
+        "bearingAfterDegrees" : 193.96092438769193,
+        "crossing" : null
+      }, {
+        "index" : 60,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0525882,
+          "latitude" : 37.5447072
+        },
+        "geometryIndex" : 106,
+        "distanceFromStartMeters" : 2998.428064268105,
+        "distanceToNextStepMeters" : 40.9851241213546,
+        "durationToNextStepSeconds" : 29.27508865811069,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 진행하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 193.96094415183563,
+        "bearingAfterDegrees" : 78.26642195581371,
+        "crossing" : null
+      }, {
+        "index" : 61,
+        "type" : "CONTINUE",
+        "coordinate" : {
+          "longitude" : 127.0530301,
+          "latitude" : 37.5447666
+        },
+        "geometryIndex" : 109,
+        "distanceFromStartMeters" : 3039.4131883894597,
+        "distanceToNextStepMeters" : 12.312309751438988,
+        "durationToNextStepSeconds" : 8.794506965313758,
+        "instruction" : "갈림길에서 계속 직진하세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 60.155759766847154,
+        "bearingAfterDegrees" : 75.9932004556174,
+        "crossing" : null
+      }, {
+        "index" : 62,
+        "type" : "TURN_LEFT",
+        "coordinate" : {
+          "longitude" : 127.0531656,
+          "latitude" : 37.5447934
+        },
+        "geometryIndex" : 110,
+        "distanceFromStartMeters" : 3051.7254981408987,
+        "distanceToNextStepMeters" : 55.87610402319024,
+        "durationToNextStepSeconds" : 39.91150287370738,
+        "instruction" : "갈림길에서 왼쪽으로 돌아 연무장5길 방면으로 진행하세요.",
+        "streetName" : "연무장5길",
+        "bearingBeforeDegrees" : 75.99319954520831,
+        "bearingAfterDegrees" : 20.33092333498729,
+        "crossing" : null
+      }, {
+        "index" : 63,
+        "type" : "TURN_RIGHT",
+        "coordinate" : {
+          "longitude" : 127.0533858,
+          "latitude" : 37.5452646
+        },
+        "geometryIndex" : 111,
+        "distanceFromStartMeters" : 3107.601602164089,
+        "distanceToNextStepMeters" : 166.64242055500472,
+        "durationToNextStepSeconds" : 119.03030039643181,
+        "instruction" : "갈림길에서 오른쪽으로 돌아 진행하세요. 횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 20.33082646277336,
+        "bearingAfterDegrees" : 111.37752980691687,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 64,
+        "type" : "CROSSING",
+        "coordinate" : {
+          "longitude" : 127.0551437,
+          "latitude" : 37.5447139
+        },
+        "geometryIndex" : 113,
+        "distanceFromStartMeters" : 3274.2440227190937,
+        "distanceToNextStepMeters" : 16.94084864911747,
+        "durationToNextStepSeconds" : 12.100606177941245,
+        "instruction" : "횡단 지점을 건너세요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 111.67358071853658,
+        "bearingAfterDegrees" : 111.64661609949303,
+        "crossing" : {
+          "trafficSignals" : null
+        }
+      }, {
+        "index" : 65,
+        "type" : "ARRIVE",
+        "coordinate" : {
+          "longitude" : 127.0553223,
+          "latitude" : 37.5446577
+        },
+        "geometryIndex" : 114,
+        "distanceFromStartMeters" : 3291.184871368211,
+        "distanceToNextStepMeters" : 0.0,
+        "durationToNextStepSeconds" : 0.0,
+        "instruction" : "경로의 도착 지점에 도착했어요.",
+        "streetName" : null,
+        "bearingBeforeDegrees" : 111.64661003185404,
+        "bearingAfterDegrees" : null,
+        "crossing" : null
+      } ]
+    }
+  } ],
+  "evaluatedAt" : "2026-10-28T02:00:00Z",
+  "dataVersion" : "osm-prediction-v2-c3c982c64caa19aeaf2641638fd947024d5089db08590bb2091140a085279e65",
+  "predictionDataVersion" : "model-scene-v2-792b88c52199d95dbfe0e9d21047c87d1a7736abe14ae9725deed47b32725513",
+  "modelVersion" : "public-3d-prism-dem-v2-step0.5m",
+  "routingModelVersion" : "model-prediction-v2-snap50-shade-v1-min-sun-seconds-detour30-pareto100k-sections12k",
+  "baselineDurationSeconds" : 1915,
+  "snapping" : {
+    "origin" : {
+      "coordinate" : {
+        "longitude" : 127.0373961,
+        "latitude" : 37.5445572
+      },
+      "distanceMeters" : 0.0
+    },
+    "destination" : {
+      "coordinate" : {
+        "longitude" : 127.0553223,
+        "latitude" : 37.5446577
+      },
+      "distanceMeters" : 0.0
+    }
+  },
+  "quality" : "EXPERIMENTAL_PARTIAL_MODEL",
+  "attribution" : "VWorld public 3D model and terrain / OpenStreetMap contributors; source-specific terms apply",
+  "limitations" : [ "MODEL_HEIGHTS_ARE_NOT_ACTUAL_HEIGHTS", "PARTIAL_PROVIDER_SCENE", "CAPTURE_DATE_UNCONFIRMED", "DEM_BASE_AT_ONE_INTERIOR_POINT", "VERTICAL_REFERENCE_ASSUMED_CONSISTENT", "STRUCTURE_TAG_SCREENING_ONLY", "TREES_CLOUDS_AND_TERRAIN_HORIZON_NOT_MODELED", "FIXED_DEPARTURE_SUN", "MIDPOINT_SAMPLING_NOT_EXACT_SHADOW_BOUNDARY", "SCENE_BUFFER_150M_DISTANT_CASTERS_MAY_BE_MISSING" ],
+  "buildingModelCount" : 14308,
+  "terrainTileCount" : 703,
+  "sampleStepMeters" : 0.5,
+  "projectionMaxErrorMeters" : 1.7938714799752493E-5,
+  "omittedBuildingModelCount" : 16,
+  "sceneBufferMetersApprox" : 150.0,
+  "solarReference" : {
+    "longitude" : 127.04632430000001,
+    "latitude" : 37.54721525
+  },
+  "areaId" : "seoul-forest-seongsu",
+  "timeModelVersion" : "walking-v1-flat-1.4-steps-0.9-haversine-distance"
+}

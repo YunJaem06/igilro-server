@@ -78,24 +78,27 @@ def run(args):
     if (args.output/'scene.json').exists():
         raise ValueError('Use a fresh output folder')
     from shapely.geometry import shape, box
+    regional = getattr(args, 'regional', False)
+    max_span = .05 if regional else .02
+    scene_span = .06 if regional else .02
     if args.pilot_audit:
         audit = json.loads(args.pilot_audit.read_text(encoding='utf-8'))
-        bounds = korean_bounds(audit['graphPreview']['bounds'])
+        bounds = korean_bounds(audit['graphPreview']['bounds'], max_span=max_span)
         if hashlib.sha256(args.roads.read_bytes()).hexdigest() != audit['graphPreview']['sha256']:
             raise ValueError('Preview road checksum mismatch')
         area_id = audit['graphPreview']['areaId']
     else:
-        bounds = korean_bounds(args.bounds)
+        bounds = korean_bounds(args.bounds, max_span=max_span)
         area_id = args.area_id
     buffer = 150
     lat = (bounds[1]+bounds[3])/2
     dx, dy = buffer/(111320*math.cos(math.radians(lat))), buffer/110540
-    scene_bounds = korean_bounds([bounds[0]-dx, bounds[1]-dy, bounds[2]+dx, bounds[3]+dy])
+    scene_bounds = korean_bounds([bounds[0]-dx, bounds[1]-dy, bounds[2]+dx, bounds[3]+dy], max_span=scene_span)
     projection = projection_fit(scene_bounds)
     roads, excluded = extract_surface_roads(args.roads.read_bytes(), bounds)
     client = SpatialClient(settings(), args.cache, offline=args.offline, budget=5000)
     terrain = {}
-    indices = tile_indices(scene_bounds, limit=512)
+    indices = tile_indices(scene_bounds, limit=2048 if regional else 512, max_span=scene_span)
     for index, tile in enumerate(indices):
         terrain[tile] = client.terrain(*tile)
         if index % 25 == 0:
@@ -107,7 +110,7 @@ def run(args):
         if values is None:
             raise ValueError('Model base is outside collected terrain')
         return sample_dem(values, 15, ix, iy, x, y)
-    tiles, documents = collect_model_tiles(client, TILE_ROOTS['lod1'], scene_bounds, max_documents=128, max_tiles=4096)
+    tiles, documents = collect_model_tiles(client, TILE_ROOTS['lod1'], scene_bounds, max_documents=128, max_tiles=4096, max_span=scene_span)
     print(json.dumps({'stage': 'model-geometry', 'tiles': len(tiles)}), flush=True)
     models, omitted = [], []
     for index, tile in enumerate(tiles):
@@ -134,10 +137,11 @@ def run(args):
                 'sourceObservedAt': next(o['observedAt'] for o in client.observations if o['sha256'] == tile['sha256'])})
         if index % 10 == 0:
             print(json.dumps({'stage': 'model-geometry', 'completed': index+1, 'models': len(models)}), flush=True)
-    if not models or len(models) > 8000 or len({m['id'] for m in models}) != len(models):
+    if not models or len(models) > (24000 if regional else 8000) or len({m['id'] for m in models}) != len(models):
         raise ValueError('Missing, duplicate or excessive source models')
     access_points = json.loads(args.access_points.read_text(encoding='utf-8')) if args.access_points else []
-    root = {'schemaVersion': 2, 'kind': 'PUBLIC_3D_MODEL_PREDICTION_ONLY', 'observedAt': datetime.now(timezone.utc).isoformat(),
+    root = {'schemaVersion': 3 if regional else 2, 'scope': 'CONNECTED_REGION' if regional else 'PILOT',
+        'kind': 'PUBLIC_3D_MODEL_PREDICTION_ONLY', 'observedAt': datetime.now(timezone.utc).isoformat(),
         'graph': {'areaId': area_id, 'areaName': args.area_name, 'bounds': bounds, 'roadsFile': 'roads.osm',
                   'roadsSha256': hashlib.sha256(roads).hexdigest(), 'componentPolicy': 'LARGEST_CONNECTED_COMPONENT'},
         'sceneBounds': scene_bounds, 'sceneBufferMetersApprox': buffer, 'sceneComplete': False,
@@ -155,8 +159,8 @@ def run(args):
         'sourceDocuments': documents,
         'roadExtraction': {'sourceSha256': hashlib.sha256(args.roads.read_bytes()).hexdigest(), 'excludedStructureWayIds': excluded}}
     encoded = json.dumps(root, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
-    if len(encoded) > 32_000_000:
-        raise ValueError('Scene exceeds 32 MB')
+    if len(encoded) > (96_000_000 if regional else 32_000_000):
+        raise ValueError('Scene exceeds its bounded file budget')
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output/'roads.osm').write_bytes(roads)
     (args.output/'scene.json').write_bytes(encoded)
@@ -176,4 +180,5 @@ if __name__ == '__main__':
     p.add_argument('--cache', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--offline', action='store_true')
+    p.add_argument('--regional', action='store_true', help='Bounded connected region: <= .05 degrees, 2048 DEM tiles, 24000 models, 96 MB')
     run(p.parse_args())

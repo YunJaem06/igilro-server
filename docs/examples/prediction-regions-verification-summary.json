@@ -1,0 +1,54 @@
+{
+  "areaId" : "seoul-forest-seongsu",
+  "bounds" : {
+    "west" : 127.0305,
+    "south" : 37.5385,
+    "east" : 127.0665,
+    "north" : 37.5565
+  },
+  "predictionDataVersion" : "model-scene-v2-792b88c52199d95dbfe0e9d21047c87d1a7736abe14ae9725deed47b32725513",
+  "sourceComponentCount" : 51,
+  "excludedDisconnectedNodes" : 2621,
+  "nodes" : 2339,
+  "edges" : 2769,
+  "buildingModels" : 14308,
+  "terrainTiles" : 703,
+  "origin" : {
+    "longitude" : 127.0373961,
+    "latitude" : 37.5445572
+  },
+  "destination" : {
+    "longitude" : 127.0553223,
+    "latitude" : 37.5446577
+  },
+  "seongsuReferenceDistanceMeters" : 51.33499675767108,
+  "results" : [ {
+    "mode" : "fastest",
+    "distanceMeters" : 2680.0600042769724,
+    "durationSeconds" : 1914.3285744835507,
+    "modeledShadeRatio" : 0.4447429773532367,
+    "shadeSegmentCount" : 42
+  }, {
+    "mode" : "shade",
+    "distanceMeters" : 3291.184871368211,
+    "durationSeconds" : 2350.8463366915794,
+    "modeledShadeRatio" : 0.6738091772228589,
+    "shadeSegmentCount" : 66
+  }, {
+    "mode" : "fastest",
+    "distanceMeters" : 2680.060004276971,
+    "durationSeconds" : 1914.3285744835505,
+    "modeledShadeRatio" : 0.44474297735321366,
+    "shadeSegmentCount" : 42
+  }, {
+    "mode" : "shade",
+    "distanceMeters" : 3291.184871368211,
+    "durationSeconds" : 2350.846336691579,
+    "modeledShadeRatio" : 0.6738091772228312,
+    "shadeSegmentCount" : 66
+  } ],
+  "seongsuMapBuildings" : 68,
+  "seongsuMapShadowPolygons" : 499,
+  "fullRegionGridCells" : 10287,
+  "fullRegionTargetCellSizeMeters" : 25.0
+}

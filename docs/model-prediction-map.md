@@ -2,6 +2,8 @@
 
 2026-12-16. `POST /api/v1/routes/predictions/map`은 기존 경로 검색에 사용하는 **동일한 파일 스냅샷의 공공 3D 건물 모델·DEM**으로 지도 표시 데이터를 만든다. 공급자 실시간 호출이나 DB 추가 적재는 없다. 로컬 파일과 pinned S3 데이터 모두 기존 `scene.json`을 재사용한다. 기존 경로 응답 필드는 유지하고 모델 경로 응답에 `solarReference`만 추가했다.
 
+2026-12-17: [다지역 카탈로그](prediction-regions.md)를 추가했다. 지도 요청의 선택 쿼리 파라미터 `areaId`는 경로 응답의 areaId를 사용한다. 응답 최상위에도 areaId를 추가했으며, 생략하면 bounds를 포함하는 지역을 자동 선택한다. 기존 단일 장면과 JSON 필드는 유지한다.
+
 건물은 WGS84 MultiPolygon, 지면의 그늘은 **셀 중심 판정으로 근사한 Polygon**이다. 실제 관측 그늘이나 정밀 그림자 경계가 아니다. `quality=EXPERIMENTAL_PARTIAL_MODEL`, `physicalShadeCoverage=null`을 유지한다.
 
 ## 요청

@@ -1,0 +1,14 @@
+{
+  "defaultRegionId" : "seoul-forest-seongsu",
+  "regions" : [ {
+    "areaId" : "seoul-forest-navigation",
+    "name" : "서울숲 산책로와 주변 출입구",
+    "bounds" : [ 127.0305, 37.5385, 127.0465, 37.5515 ],
+    "predictionDataVersion" : "model-scene-v2-e3ca9834755d21b65813c101a53d39de035fe28d879462bb1d7158431a4cc908"
+  }, {
+    "areaId" : "seoul-forest-seongsu",
+    "name" : "서울숲·뚝섬·성수 연결 지역",
+    "bounds" : [ 127.0305, 37.5385, 127.0665, 37.5565 ],
+    "predictionDataVersion" : "model-scene-v2-792b88c52199d95dbfe0e9d21047c87d1a7736abe14ae9725deed47b32725513"
+  } ]
+}

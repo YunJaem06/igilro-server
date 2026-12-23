@@ -1,0 +1,13 @@
+{
+  "origin" : {
+    "longitude" : 127.0373961,
+    "latitude" : 37.5445572
+  },
+  "destination" : {
+    "longitude" : 127.0553223,
+    "latitude" : 37.5446577
+  },
+  "travelMode" : "walking",
+  "mode" : "shade",
+  "departureAt" : "2026-10-28T02:00:00Z"
+}

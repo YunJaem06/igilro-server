@@ -1,0 +1,15 @@
+{
+  "bounds" : {
+    "west" : 127.0548,
+    "south" : 37.5438,
+    "east" : 127.0568,
+    "north" : 37.5458
+  },
+  "departureAt" : "2026-10-28T02:00:00Z",
+  "cellSizeMeters" : null,
+  "predictionDataVersion" : "model-scene-v2-792b88c52199d95dbfe0e9d21047c87d1a7736abe14ae9725deed47b32725513",
+  "solarReference" : {
+    "longitude" : 127.04632430000001,
+    "latitude" : 37.54721525
+  }
+}

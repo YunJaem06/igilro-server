@@ -12,7 +12,7 @@ import com.igilro.server.route.application.ModelMapSource
 import com.igilro.server.route.application.GetModelMapUseCase
 import com.igilro.server.route.application.SearchModelPredictionUseCase
 import com.igilro.server.route.application.RouteSearchAdmission
-import com.igilro.server.route.infrastructure.prediction.FileModelPredictionSource
+import com.igilro.server.route.infrastructure.prediction.ConfiguredModelPredictionSource
 import com.igilro.server.route.infrastructure.data.RouteDataFiles
 import java.nio.file.Path
 import org.springframework.context.annotation.Bean
@@ -30,9 +30,13 @@ class RouteConfiguration {
     )
 
     @Bean
-    fun modelPredictionSource(@Value("\${igilro.shade-prediction.file:}") file: String, data: RouteDataFiles): FileModelPredictionSource {
-        require(data.prepared == null || file.isBlank()) { "Choose the local prediction file or pinned S3 dataset, not both" }
-        return FileModelPredictionSource(data.prepared?.directory?.resolve("scene.json") ?: file.takeIf { it.isNotBlank() }?.let(Path::of))
+    fun modelPredictionSource(@Value("\${igilro.shade-prediction.file:}") file: String,
+        @Value("\${igilro.shade-prediction.manifest:}") manifest: String,
+        @Value("\${igilro.shade-prediction.max-cached-regions:2}") maxCachedRegions: Int,
+        data: RouteDataFiles): ConfiguredModelPredictionSource {
+        require(data.prepared == null || (file.isBlank() && manifest.isBlank())) { "Choose local prediction data or pinned S3 dataset, not both" }
+        return ConfiguredModelPredictionSource(data.prepared?.directory?.resolve("scene.json") ?: file.takeIf { it.isNotBlank() }?.let(Path::of),
+            manifest.takeIf { it.isNotBlank() }?.let(Path::of),maxCachedRegions)
     }
 
     @Bean

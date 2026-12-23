@@ -26,17 +26,17 @@ TILE_ROOTS = {
 SIDE = 65
 
 
-def korean_bounds(bounds):
+def korean_bounds(bounds, max_span=.02):
     if len(bounds) != 4 or any(isinstance(x, bool) or not isinstance(x, (float, int)) or not math.isfinite(x) for x in bounds):
         raise ValueError("Expected finite WGS84 bounds")
     west, south, east, north = bounds
-    if not (124 <= west < east <= 132 and 33 <= south < north <= 39 and east-west <= .02 and north-south <= .02):
+    if not (0 < max_span <= .06 and 124 <= west < east <= 132 and 33 <= south < north <= 39 and east-west <= max_span and north-south <= max_span):
         raise ValueError("Only a bounded Korean pilot is supported")
     return tuple(bounds)
 
 
-def tile_indices(bounds, level=15, limit=64):
-    west, south, east, north = korean_bounds(bounds)
+def tile_indices(bounds, level=15, limit=64, max_span=.02):
+    west, south, east, north = korean_bounds(bounds, max_span=max_span)
     if level != 15:
         raise ValueError("Audit requires source maximum level 15; no coarser fallback")
     size = 36 / 2**level
@@ -305,9 +305,9 @@ class SpatialClient:
         return self._cached({"kind":"3d-model","url":url},lambda:url,8_000_000,validator)
 
 
-def collect_model_tiles(client, root_url, bounds, max_documents=32, max_tiles=32):
+def collect_model_tiles(client, root_url, bounds, max_documents=32, max_tiles=32, max_span=.02):
     """Follow source regions and replacement children; never fetch nationwide meshes."""
-    bounds = korean_bounds(bounds)
+    bounds = korean_bounds(bounds, max_span=max_span)
     documents, seen, tiles = [(root_url,0)], set(), []
     while documents:
         url, depth = documents.pop(0)
