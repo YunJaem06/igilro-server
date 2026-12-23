@@ -7,7 +7,7 @@ class RouteSearchRejected(
     val retryAfterSeconds: Long,
 ) : RuntimeException(reason.name)
 
-/** One process-wide token bucket and execution budget shared by both route searches. */
+/** One process-wide token bucket and execution budget shared by route searches and model map rendering. */
 class RouteSearchAdmission(
     private val requestsPerSecond: Int = 4,
     private val burstCapacity: Int = 4,

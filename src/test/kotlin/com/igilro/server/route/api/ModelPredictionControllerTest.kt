@@ -46,6 +46,8 @@ class ModelPredictionControllerTest {
             .andExpect(jsonPath("$.routes[0].metrics").doesNotExist())
             .andExpect(jsonPath("$.predictionDataVersion").value("model-fixture"))
             .andExpect(jsonPath("$.dataVersion").value("fixture-graph"))
+            .andExpect(jsonPath("$.solarReference.longitude").value(127.0375))
+            .andExpect(jsonPath("$.solarReference.latitude").value(37.54835))
             .andExpect(jsonPath("$.routes[0].shadeSegments[0].state").value("SHADE"))
             .andExpect(jsonPath("$.routes[0].shadeSegments[0].geometry.type").value("LineString"))
             .andExpect(jsonPath("$.routes[0].shadeSegments[1].state").value("SUNLIGHT"))

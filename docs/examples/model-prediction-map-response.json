@@ -1,0 +1,83 @@
+{
+  "bounds" : [ 127.03869020724443, 37.539514579679654, 127.03929020724442, 37.54011457967966 ],
+  "evaluatedAt" : "2026-10-28T02:00:00Z",
+  "predictionDataVersion" : "model-scene-v2-e3ca9834755d21b65813c101a53d39de035fe28d879462bb1d7158431a4cc908",
+  "modelVersion" : "public-3d-prism-dem-v2-step0.5m",
+  "solarReference" : {
+    "longitude" : 127.04008438235908,
+    "latitude" : 37.54616081988728
+  },
+  "sunAltitudeDegrees" : 36.69029921133553,
+  "sunAzimuthDegrees" : 156.78772179306452,
+  "buildings" : {
+    "features" : [ {
+      "id" : "vworld:lod1:e184809272257ad471ede34a69a09ecbcd4f11725e62c309149df5d4511aedda:BLD01000000GQBSAT",
+      "geometry" : {
+        "coordinates" : [ [ [ [ 127.03902432715516, 37.539824433471395 ], [ 127.03902432679425, 37.5398244340542 ], [ 127.0389958364438, 37.539835227795535 ], [ 127.03897862358046, 37.53984174925743 ], [ 127.03897862324754, 37.539841749114046 ], [ 127.03895608733369, 37.53980427354741 ], [ 127.03900360141616, 37.53978741010188 ], [ 127.03900360176732, 37.539787410223816 ], [ 127.03902432715516, 37.539824433471395 ] ] ] ],
+        "type" : "MultiPolygon"
+      },
+      "properties" : {
+        "modelHeightMeters" : 3.0,
+        "baseElevationMeters" : 17.64817797777842,
+        "geometryStatus" : "AVAILABLE",
+        "heightSource" : "VWORLD_MODEL_ATTRIBUTE",
+        "baseMethod" : "DEM_AT_MODEL_INTERIOR_POINT"
+      },
+      "type" : "Feature"
+    } ],
+    "type" : "FeatureCollection"
+  },
+  "shadows" : {
+    "features" : [ {
+      "id" : "shade-18-11-15",
+      "geometry" : {
+        "coordinates" : [ [ [ 127.03893465168888, 37.53983222673848 ], [ 127.03902354057776, 37.53983222673848 ], [ 127.03902354057776, 37.5398498737973 ], [ 127.03893465168888, 37.5398498737973 ], [ 127.03893465168888, 37.53983222673848 ] ] ],
+        "type" : "Polygon"
+      },
+      "properties" : {
+        "row" : 18,
+        "fromColumn" : 11,
+        "toColumnExclusive" : 15,
+        "state" : "MODEL_BASED_SHADE"
+      },
+      "type" : "Feature"
+    }, {
+      "id" : "shade-19-12-14",
+      "geometry" : {
+        "coordinates" : [ [ [ 127.03895687391109, 37.5398498737973 ], [ 127.03900131835553, 37.5398498737973 ], [ 127.03900131835553, 37.53986752085613 ], [ 127.03895687391109, 37.53986752085613 ], [ 127.03895687391109, 37.5398498737973 ] ] ],
+        "type" : "Polygon"
+      },
+      "properties" : {
+        "row" : 19,
+        "fromColumn" : 12,
+        "toColumnExclusive" : 14,
+        "state" : "MODEL_BASED_SHADE"
+      },
+      "type" : "Feature"
+    } ],
+    "type" : "FeatureCollection"
+  },
+  "grid" : {
+    "columns" : 27,
+    "rows" : 34,
+    "targetCellSizeMeters" : 2.0,
+    "columnWidthMeters" : 1.9593317481574617,
+    "rowHeightMeters" : 1.9622661217868924,
+    "sampledCellCount" : 918,
+    "shadedCellCount" : 6,
+    "buildingCellCount" : 6,
+    "sampling" : "CELL_CENTER",
+    "rowOrder" : "SOUTH_TO_NORTH"
+  },
+  "attribution" : "VWorld public 3D model and terrain / OpenStreetMap contributors; source-specific terms apply",
+  "limitations" : [ "MODEL_HEIGHTS_ARE_NOT_ACTUAL_HEIGHTS", "PARTIAL_PROVIDER_SCENE", "CAPTURE_DATE_UNCONFIRMED", "DEM_BASE_AT_ONE_INTERIOR_POINT", "VERTICAL_REFERENCE_ASSUMED_CONSISTENT", "STRUCTURE_TAG_SCREENING_ONLY", "TREES_CLOUDS_AND_TERRAIN_HORIZON_NOT_MODELED", "FIXED_DEPARTURE_SUN", "MIDPOINT_SAMPLING_NOT_EXACT_SHADOW_BOUNDARY", "SCENE_BUFFER_150M_DISTANT_CASTERS_MAY_BE_MISSING", "CELL_CENTER_SHADOW_MASK_NOT_EXACT_BOUNDARY", "BUILDING_INTERIOR_CELLS_EXCLUDED", "BUILDING_FOOTPRINT_BBOX_SELECTION_UNCLIPPED", "UNSUPPORTED_FOOTPRINT_GEOMETRY_IS_NULL_CASTERS_RETAINED" ],
+  "buildingModelCount" : 3064,
+  "omittedBuildingModelCount" : 0,
+  "sceneBufferMetersApprox" : 150.0,
+  "projectionMaxErrorMeters" : 4.884026344079947E-6,
+  "unrenderableBuildingModelCount" : 0,
+  "areaId" : "seoul-forest-navigation",
+  "quality" : "EXPERIMENTAL_PARTIAL_MODEL",
+  "physicalShadeCoverage" : null,
+  "mapModelVersion" : "public-3d-ground-shadow-grid-v1"
+}

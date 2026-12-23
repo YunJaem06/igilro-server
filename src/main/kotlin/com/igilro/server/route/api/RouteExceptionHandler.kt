@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice
 import org.springframework.web.context.request.WebRequest
 import java.time.Clock
 
-@RestControllerAdvice(assignableTypes = [RouteController::class, ModelPredictionController::class])
+@RestControllerAdvice(assignableTypes = [RouteController::class, ModelPredictionController::class, ModelMapController::class])
 @Order(Ordered.HIGHEST_PRECEDENCE)
 class RouteExceptionHandler(clock: Clock) {
     private val responder = ApiErrorResponder(clock)
@@ -35,7 +35,11 @@ class RouteExceptionHandler(clock: Clock) {
     @ExceptionHandler(RouteFailure::class)
     fun handle(failure: RouteFailure, request: WebRequest) = when (failure.reason) {
         RouteFailureReason.INVALID_QUERY -> responder.respond(HttpStatus.BAD_REQUEST, "INVALID_ROUTE_QUERY", "지원하는 경로 조건과 검색 범위를 확인해 주세요.", request)
-        RouteFailureReason.OUTSIDE_SUPPORTED_AREA -> responder.respond(HttpStatus.UNPROCESSABLE_CONTENT, "OUTSIDE_SUPPORTED_AREA", "출발·도착 지점이 같은 지원 지역 안에 있어야 합니다.", request)
+        RouteFailureReason.PREDICTION_REGION_NOT_FOUND -> responder.respond(HttpStatus.NOT_FOUND, "PREDICTION_REGION_NOT_FOUND", "요청한 예측 지원 지역을 찾을 수 없습니다.", request)
+        RouteFailureReason.INVALID_MAP_QUERY -> responder.respond(HttpStatus.BAD_REQUEST, "INVALID_MAP_QUERY", "지도 범위와 해상도를 확인해 주세요.", request)
+        RouteFailureReason.PREDICTION_VERSION_MISMATCH -> responder.respond(HttpStatus.CONFLICT, "PREDICTION_VERSION_MISMATCH", "예측 데이터가 변경되었습니다. 경로와 지도 데이터를 다시 요청해 주세요.", request)
+        RouteFailureReason.MAP_DATA_LIMIT_EXCEEDED -> responder.respond(HttpStatus.SERVICE_UNAVAILABLE, "MAP_DATA_LIMIT_EXCEEDED", "지도 범위를 줄이거나 해상도를 낮춰 다시 시도해 주세요.", request)
+        RouteFailureReason.OUTSIDE_SUPPORTED_AREA -> responder.respond(HttpStatus.UNPROCESSABLE_CONTENT, "OUTSIDE_SUPPORTED_AREA", "요청 좌표와 범위가 같은 지원 지역 안에 있어야 합니다.", request)
         RouteFailureReason.NOT_FOUND -> responder.respond(HttpStatus.NOT_FOUND, "ROUTE_NOT_FOUND", "연결 가능한 보행 경로를 찾을 수 없습니다.", request)
         RouteFailureReason.DATA_UNAVAILABLE -> responder.respond(HttpStatus.SERVICE_UNAVAILABLE, "ROUTING_DATA_UNAVAILABLE", "보행 경로 데이터를 사용할 수 없습니다.", request)
         RouteFailureReason.PREDICTION_DATA_UNAVAILABLE -> responder.respond(HttpStatus.SERVICE_UNAVAILABLE, "PREDICTION_DATA_UNAVAILABLE", "모델 기반 예측 자료를 사용할 수 없습니다.", request)

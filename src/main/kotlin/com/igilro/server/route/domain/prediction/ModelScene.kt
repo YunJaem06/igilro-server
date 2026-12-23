@@ -85,7 +85,7 @@ class ScenePrism(val id: String, val height: Double, val base: Double, val polyg
         }
         return inside
     }
-    private fun contains(p: Point2)=polygons.any { insideRing(p,it.first()) && it.drop(1).none { h -> insideRing(p,h) } }
+    internal fun contains(p: Point2)=polygons.any { insideRing(p,it.first()) && it.drop(1).none { h -> insideRing(p,h) } }
     fun blocks(p: Point2, receiverHeight: Double, direction: Point2, slope: Double): Boolean {
         if(receiverHeight>=base+height) return false
         val enter=max(0.0,(base-receiverHeight)/slope);val leave=(base+height-receiverHeight)/slope
@@ -127,12 +127,63 @@ private class ShadowIndex(entries: List<Pair<ScenePrism,List<Double>>>,depth: In
         return leaf.any { (prism,b) -> p.x>=b[0] && p.y>=b[1] && p.x<=b[2] && p.y<=b[3] && prism.blocks(p,z,direction,slope) } ||
             children.any { it.blocks(p,z,direction,slope) }
     }
+    fun containsBuilding(p: Point2): Boolean {
+        if(p.x<bounds[0] || p.y<bounds[1] || p.x>bounds[2] || p.y>bounds[3]) return false
+        return leaf.any { (prism,_) -> prism.contains(p) } || children.any { it.containsBuilding(p) }
+    }
 }
 
 class ModelScene(val projection: SceneProjection, terrain: List<TerrainTile>, val buildings: List<ScenePrism>) {
     private val tiles=terrain.associateBy { it.x to it.y }
     private val minimumElevation=terrain.minOf { it.values.min() }
     init { require(terrain.isNotEmpty() && tiles.size==terrain.size && buildings.isNotEmpty()) }
+    private val mapBuildings by lazy {
+        val started=System.nanoTime()
+        fun checkBudget() {
+            if(System.nanoTime()-started>3_000_000_000L) throw RouteFailure(RouteFailureReason.MAP_DATA_LIMIT_EXCEEDED)
+        }
+        buildings.map { prism ->
+            checkBudget()
+            // Remove only zero-length edges; no buffering, hull or topology repair is applied.
+            val polygons=prism.polygons.map { polygon -> polygon.map { ring ->
+                ring.filterIndexed { index,point -> index==0 || point!=ring[index-1] }
+            } }
+            val displayPolygons=polygons.map { polygon ->
+                polygon.mapIndexed { index, ring ->
+                    val coordinates=ring.mapIndexed { pointIndex,point ->
+                        if(pointIndex%128==0) checkBudget()
+                        projection.inverse(point)
+                    }
+                    // RFC 7946 right-hand winding: exterior CCW, holes CW. Shift origin to avoid cancellation.
+                    val origin=coordinates.first()
+                    val area=coordinates.zipWithNext().sumOf { (a,b) ->
+                        (a.longitude-origin.longitude)*(b.latitude-origin.latitude)-(b.longitude-origin.longitude)*(a.latitude-origin.latitude)
+                    }
+                    if((area>0)!=(index==0)) coordinates.reversed() else coordinates
+                }
+            }
+            // Validate emitted WGS84 topology: inverse rounding can turn tiny model spikes into crossings.
+            val longitudeScale=111_000*cos(Math.toRadians(projection.origin.latitude))
+            val displayPlane=displayPolygons.map { polygon -> polygon.map { ring -> ring.map { c ->
+                Point2((c.longitude-projection.origin.longitude)*longitudeScale,(c.latitude-projection.origin.latitude)*111_000)
+            } } }
+            MapBuilding(prism.id,prism.height,prism.base,displayPolygons,
+                ModelFootprintValidation.renderable(displayPlane,::checkBudget))
+        }
+    }
+    private fun shadowIndex(direction: Point2,slope: Double)=
+        ShadowIndex(buildings.map { it to it.shadowBounds(direction,slope,minimumElevation) })
+
+    fun map(grid: MapGrid,center: Coordinate,sun: SolarPosition): ModeledMap {
+        val started=System.nanoTime()
+        require(sun.altitudeDegrees in 5.0..90.0)
+        val direction=projection.sunDirection(center,sun.azimuthDegrees)
+        val slope=tan(Math.toRadians(sun.altitudeDegrees))
+        // Include all casters, even those whose footprints are outside the viewport.
+        val index=shadowIndex(direction,slope)
+        return ModelMapRenderer(projection,mapBuildings,index::containsBuilding,
+            { coordinate,point -> index.blocks(point,elevation(coordinate),direction,slope) }).render(grid,started)
+    }
     fun elevation(c: Coordinate): Double {
         val size=36.0/(1 shl 15)
         val tile=tiles[floor((c.longitude+180)/size).toInt() to floor((c.latitude+90)/size).toInt()]
@@ -150,7 +201,7 @@ class ModelScene(val projection: SceneProjection, terrain: List<TerrainTile>, va
         val direction=projection.sunDirection(center,sun.azimuthDegrees)
         val slope=tan(Math.toRadians(sun.altitudeDegrees))
         require(sun.altitudeDegrees in 5.0..90.0)
-        val index=ShadowIndex(buildings.map { it to it.shadowBounds(direction,slope,minimumElevation) })
+        val index=shadowIndex(direction,slope)
         return paths.map { path ->
             var total=0.0;var shaded=0.0
             val sections=mutableListOf<ModeledShadeSection>()

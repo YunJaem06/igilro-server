@@ -2,6 +2,8 @@ package com.igilro.server.route.infrastructure.prediction
 
 import com.igilro.server.route.domain.*
 import com.igilro.server.route.domain.prediction.ModelScene
+import com.igilro.server.route.domain.prediction.MapGrid
+import com.igilro.server.route.domain.shade.SolarPosition
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.io.TempDir
 import tools.jackson.databind.json.JsonMapper
@@ -30,6 +32,21 @@ class FileModelPredictionSourceTest {
         val path=folder.resolve("scene.json");Files.write(path,JsonMapper.builder().build().writeValueAsBytes(root));return path
     }
     @Test fun `disabled source leaves ordinary route and health services independent`() { assertNull(FileModelPredictionSource(null).current()) }
+    @Test fun `map and route use one immutable model snapshot and preserve original footprint coordinates`() {
+        val source=FileModelPredictionSource(scene());val info=source.current()!!
+        val center=Coordinate(127.03755,37.54825)
+        val grid=MapGrid.create(Bounds(127.0375,37.5482,127.0376,37.5483),2.0)
+        val result=source.map(info,grid,center,SolarPosition(45.0,90.0))
+        val ring=result.buildings.single().polygons.single().single()
+        assertEquals(Coordinate(127.0375,37.5482),ring.first())
+        assertEquals(20.0,result.buildings.single().modelHeightMeters)
+        assertEquals(RouteFailureReason.PREDICTION_VERSION_MISMATCH,assertFailsWith<RouteFailure> {
+            source.map(info.copy(dataVersion="old"),grid,center,SolarPosition(45.0,90.0))
+        }.reason)
+        assertEquals(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE,assertFailsWith<RouteFailure> {
+            FileModelPredictionSource(null).map(info,grid,center,SolarPosition(45.0,90.0))
+        }.reason)
+    }
     @Test fun `file snapshot parses original walking graph without DB activation and detects tampering`() {
         val file=scene();val info=FileModelPredictionSource(file).current()!!
         assertEquals(2,info.graph.nodes.size);assertEquals(1,info.buildingCount);assertTrue(info.dataVersion.startsWith("model-scene-v2-"))

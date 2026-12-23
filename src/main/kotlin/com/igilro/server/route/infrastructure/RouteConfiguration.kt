@@ -8,6 +8,8 @@ import com.igilro.server.route.application.ImportBuildingShadeUseCase
 import com.igilro.server.route.domain.shade.BuildingShadeImportRepository
 import com.igilro.server.route.domain.*
 import com.igilro.server.route.application.ModelPredictionSource
+import com.igilro.server.route.application.ModelMapSource
+import com.igilro.server.route.application.GetModelMapUseCase
 import com.igilro.server.route.application.SearchModelPredictionUseCase
 import com.igilro.server.route.application.RouteSearchAdmission
 import com.igilro.server.route.infrastructure.prediction.FileModelPredictionSource
@@ -28,7 +30,7 @@ class RouteConfiguration {
     )
 
     @Bean
-    fun modelPredictionSource(@Value("\${igilro.shade-prediction.file:}") file: String, data: RouteDataFiles): ModelPredictionSource {
+    fun modelPredictionSource(@Value("\${igilro.shade-prediction.file:}") file: String, data: RouteDataFiles): FileModelPredictionSource {
         require(data.prepared == null || file.isBlank()) { "Choose the local prediction file or pinned S3 dataset, not both" }
         return FileModelPredictionSource(data.prepared?.directory?.resolve("scene.json") ?: file.takeIf { it.isNotBlank() }?.let(Path::of))
     }
@@ -36,6 +38,10 @@ class RouteConfiguration {
     @Bean
     fun searchModelPredictionUseCase(source: ModelPredictionSource, clock: Clock, admission: RouteSearchAdmission) =
         SearchModelPredictionUseCase(source, clock, admission)
+
+    @Bean
+    fun getModelMapUseCase(source: ModelMapSource, clock: Clock, admission: RouteSearchAdmission) =
+        GetModelMapUseCase(source, clock, admission)
 
     @Bean
     fun searchWalkingRouteUseCase(repository: WalkingGraphRepository, clock: Clock, shadeEvaluator: RouteShadeEvaluator,

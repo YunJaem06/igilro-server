@@ -1,6 +1,7 @@
 package com.igilro.server.route.infrastructure.prediction
 
 import com.igilro.server.route.application.ModelPredictionSource
+import com.igilro.server.route.application.ModelMapSource
 import com.igilro.server.route.domain.*
 import com.igilro.server.route.domain.prediction.*
 import com.igilro.server.route.domain.shade.*
@@ -15,9 +16,14 @@ import java.nio.ByteOrder
 import java.util.Base64
 
 /** One immutable file snapshot, separate from the active direct-height DB. */
-class FileModelPredictionSource(file: Path?) : ModelPredictionSource {
+class FileModelPredictionSource(file: Path?) : ModelPredictionSource, ModelMapSource {
     private val loaded: Pair<PredictionSceneInfo,ModelScene>? = file?.let { read(it) }
     override fun current()=loaded?.first
+    override fun map(info: PredictionSceneInfo,grid: MapGrid,center: Coordinate,sun: SolarPosition): ModeledMap {
+        val snapshot=loaded ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
+        if(info.dataVersion!=snapshot.first.dataVersion) throw RouteFailure(RouteFailureReason.PREDICTION_VERSION_MISMATCH)
+        return snapshot.second.map(grid,center,sun)
+    }
     override fun measure(info: PredictionSceneInfo,paths: List<List<Coordinate>>,center: Coordinate,sun: SolarPosition): List<ShadePathMeasurement> {
         val snapshot=loaded ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
         if(info.dataVersion!=snapshot.first.dataVersion) throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)

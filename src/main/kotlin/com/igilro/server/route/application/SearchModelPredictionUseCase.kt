@@ -5,28 +5,27 @@ import com.igilro.server.route.domain.prediction.*
 import com.igilro.server.route.domain.shade.*
 import java.time.Clock
 
-interface ModelPredictionSource {
-    fun current(): PredictionSceneInfo?
+interface ModelPredictionSource : PredictionSceneCatalog {
     fun measure(info: PredictionSceneInfo, paths: List<List<Coordinate>>, center: Coordinate, sun: SolarPosition): List<ShadePathMeasurement>
     fun trace(info: PredictionSceneInfo,path: List<Coordinate>,center: Coordinate,sun: SolarPosition): ModeledPathPrediction
 }
 
 data class ModelPredictionResult(val result: RouteSearchResult,val info: PredictionSceneInfo,val baselineModeledShadeRatio: Double,
-    val sections: List<ModeledShadeSection>)
+    val sections: List<ModeledShadeSection>,val solarReference: Coordinate)
 
 class SearchModelPredictionUseCase(
     private val source: ModelPredictionSource,
     private val clock: Clock,
     private val admission: RouteSearchAdmission,
 ) {
-    fun execute(query: RouteQuery): ModelPredictionResult {
+    fun execute(query: RouteQuery,areaId: String?=null): ModelPredictionResult {
         if(query.travelMode!="walking" || query.mode !in setOf("fastest","shade","sunlight") || query.origin==query.destination)
             throw RouteFailure(RouteFailureReason.INVALID_QUERY)
-        return admission.execute { search(query) }
+        return admission.execute { search(query,areaId) }
     }
 
-    private fun search(query: RouteQuery): ModelPredictionResult {
-        val info=source.current() ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
+    private fun search(query: RouteQuery,areaId: String?): ModelPredictionResult {
+        val info=source.resolve(listOf(query.origin,query.destination),areaId) ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
         val graph=info.graph
         if(!graph.bounds.contains(query.origin) || !graph.bounds.contains(query.destination)) throw RouteFailure(RouteFailureReason.OUTSIDE_SUPPORTED_AREA)
         val at=query.departureAt ?: clock.instant()
@@ -47,8 +46,9 @@ class SearchModelPredictionUseCase(
         }
         val trace=source.trace(info,result.route.coordinates,center,sun)
         return ModelPredictionResult(result.copy(shade=trace.measurement.evaluation,guidance=RouteGuidanceGenerator().generate(graph,result.route)),info,
-            if(network==null) trace.measurement.evaluation.ratio!! else measurements.first().evaluation.ratio!!,trace.sections)
+            if(network==null) trace.measurement.evaluation.ratio!! else measurements.first().evaluation.ratio!!,trace.sections,center)
     }
-    fun coverage()=source.current() ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
+    fun coverage(areaId: String?=null)=source.resolve(emptyList(),areaId) ?: throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE)
+    fun regions()=source.regions().also { if(it.isEmpty()) throw RouteFailure(RouteFailureReason.PREDICTION_DATA_UNAVAILABLE) }
     companion object { const val MAXIMUM_SNAP_METERS=50.0 }
 }

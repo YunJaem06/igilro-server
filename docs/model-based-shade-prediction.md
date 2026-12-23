@@ -4,6 +4,8 @@
 
 2026-10-29: 기존 응답을 유지하고 `routes[].guidance`에 보행 길안내 단계를 추가했다. 출발·실제 분기·원본 횡단·도착, 누적 거리·geometry 인덱스의 정확한 계약은 [길안내 단계 문서](walking-guidance.md)를 따른다. 기존 shadeSegments와 서로 다른 분할이며, 최신 아래 응답 예시에도 guidance를 포함한다.
 
+2026-12-16: 지도용 건물·지면 그늘 데이터는 `POST /api/v1/routes/predictions/map`을 사용한다. [지도 API와 Flutter 연결 문서](model-prediction-map.md)를 참고한다. 모델 경로 응답에 `solarReference: {longitude,latitude}`를 추가했다. 지도 요청에 경로의 `evaluatedAt`, `predictionDataVersion`, `solarReference`를 전달하면 같은 태양·장면으로 계산한다. 기존 캡처 예시는 추가 전 응답이며 기존 필드·계산 결과는 유지한다.
+
 ## 검색 범위와 연결성
 
 `GET /api/v1/routes/predictions/coverage`를 먼저 호출한다. 앱에 예전 300m 실험 구역 좌표를 고정하지 않는다.
